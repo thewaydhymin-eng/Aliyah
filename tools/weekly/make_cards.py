@@ -1,11 +1,14 @@
 """Daily Aliyah image cards (1080x1350), two designs x two languages.
-Usage: python3 -I make_cards.py OUTDIR LOGO week.json
+Usage: python3 -I make_cards.py OUTDIR LOGO week.json [PHOTO.png]
+PHOTO (optional) is a cut-out portrait with a transparent background; it stands at the bottom right of every card
+and the blessing moves to the left to make room.
 Writes <parashah>-aliyah-N-design-{A,B}[-af].jpg
 A = dark night-and-gold card (also used as the website/Telegram/Facebook preview), B = light paper card."""
 import sys, json, re, random, datetime
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 OUT, LOGO, DATA = sys.argv[1:4]
+PHOTO = sys.argv[4] if len(sys.argv) > 4 else None
 G = "/usr/share/fonts/truetype/google-fonts/"
 HEBF = "/usr/share/fonts/truetype/freefont/FreeSerif.ttf"
 HEBFB = "/usr/share/fonts/truetype/freefont/FreeSerifBold.ttf"
@@ -44,8 +47,8 @@ def line_w(line, f, hf):
     ws = line.split(" ")
     return sum(word_w(w, f, hf) for w in ws) + sp * (len(ws) - 1)
 
-def draw_line(d, line, f, hf, y, fill, hoff=0):
-    x = (W - line_w(line, f, hf)) / 2
+def draw_line(d, line, f, hf, y, fill, hoff=0, cx=W / 2):
+    x = cx - line_w(line, f, hf) / 2
     sp = f.getlength(" ")
     for w in line.split(" "):
         for t, h in runs(w):
@@ -56,9 +59,9 @@ def draw_line(d, line, f, hf, y, fill, hoff=0):
                 d.text((x, y), t, font=f, fill=fill); x += f.getlength(t)
         x += sp
 
-def block(d, text, f, hf, y, maxw, lh, fill, hoff=0):
+def block(d, text, f, hf, y, maxw, lh, fill, hoff=0, cx=W / 2):
     for ln in wrap(text, f, hf, maxw):
-        draw_line(d, ln, f, hf, y, fill, hoff); y += lh
+        draw_line(d, ln, f, hf, y, fill, hoff, cx); y += lh
     return y
 
 def spaced(d, text, f, y, fill, track):
@@ -101,6 +104,17 @@ def datestr(d, L):
     return f"{DAYS[L][dt.weekday()]} {dt.day} {MONTHS[L][dt.month - 1]} {dt.year}"
 
 logo = Image.open(LOGO).convert("RGBA")
+CUT = None
+if PHOTO:
+    CUT = Image.open(PHOTO).convert("RGBA"); CUT = CUT.crop(CUT.getbbox())
+
+def add_photo(im, bottom=1232, h=300):
+    c = CUT.resize((int(CUT.width * h / CUT.height), h), Image.LANCZOS)
+    if c.width > 340: c = CUT.resize((340, int(CUT.height * 340 / CUT.width)), Image.LANCZOS)
+    x, y = W - c.width - 50, bottom - c.height
+    sh = Image.new("RGBA", c.size, (0, 0, 0, 0)); sh.putalpha(c.getchannel("A").point(lambda a: int(a * .4)))
+    out = im.convert("RGBA"); out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)), (x + 8, y + 4)); out.alpha_composite(c, (x, y))
+    return out.convert("RGB")
 BGA, BGB = bg_dark(), bg_light()
 
 def fit_hook(text, path, var, hpath, maxw, maxh, start):
@@ -122,7 +136,11 @@ def card_a(a, L):
     y = block(d, c["hook"], f, hf, 650, 820, int(s * 1.38), cream, hoff=int(s * .08))
     y += 28; d.line([(380, y), (700, y)], fill=gold, width=2); y += 42
     bf = font(G + "Lora-Italic-Variable.ttf", 31, "Italic"); bhf = font(HEBF, 32)
-    block(d, c["blessing"], bf, bhf, y, 560, 46, (191, 178, 158), hoff=2)
+    if PHOTO: block(d, c["blessing"], bf, bhf, y, 500, 46, (191, 178, 158), hoff=2, cx=400)
+    else: block(d, c["blessing"], bf, bhf, y, 560, 46, (191, 178, 158), hoff=2)
+    if PHOTO:
+        d.line([(90, 1232), (990, 1232)], fill=(120, 98, 62), width=1)
+        im = add_photo(im); d = ImageDraw.Draw(im)
     spaced(d, f"{datestr(a['date'], L)}  ·  THEWAYDERECH.CO.ZA", font(G + "Poppins-Regular.ttf", 22), 1258, (183, 170, 149), 2)
     return im
 
@@ -136,8 +154,10 @@ def card_b(a, L):
     y = block(d, c["hook"], f, hf, 470, 860, int(s * 1.32), ink, hoff=int(s * .06))
     y += 30; d.line([(470, y), (610, y)], fill=gold, width=3); y += 40
     bf = font(G + "Lora-Italic-Variable.ttf", 32, "Italic"); bhf = font(HEBF, 33)
-    block(d, c["blessing"], bf, bhf, y, 640, 48, grey, hoff=2)
+    if PHOTO: block(d, c["blessing"], bf, bhf, y, 520, 48, grey, hoff=2, cx=400)
+    else: block(d, c["blessing"], bf, bhf, y, 640, 48, grey, hoff=2)
     d.line([(90, 1220), (990, 1220)], fill=(214, 204, 188), width=1)
+    if PHOTO: im = add_photo(im, bottom=1220); d = ImageDraw.Draw(im)
     spaced(d, f"{datestr(a['date'], L)}  ·  THEWAYDERECH.CO.ZA", font(G + "Poppins-Medium.ttf", 22), 1250, grey, 2)
     return im
 
