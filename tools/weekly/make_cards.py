@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 OUT, LOGO, DATA = sys.argv[1:4]
 PHOTO = sys.argv[4] if len(sys.argv) > 4 else None
 import os
-PHOTO_H = int(os.environ.get("PHOTO_H", "300"))  # height of the cut-out photo in pixels
+PHOTO_H = int(os.environ.get("PHOTO_H", "450"))  # height of the cut-out photo in pixels
 G = "/usr/share/fonts/truetype/google-fonts/"
 HEBF = "/usr/share/fonts/truetype/freefont/FreeSerif.ttf"
 HEBFB = "/usr/share/fonts/truetype/freefont/FreeSerifBold.ttf"
