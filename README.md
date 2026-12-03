@@ -2,6 +2,8 @@
 
 Daily Aliyah (English and Afrikaans) for thewayderech.co.za, published with GitHub Pages.
 
+> New chat? Start with [HANDOVER.md](HANDOVER.md).
+
 ## What is here
 
 | Path | What it is |
