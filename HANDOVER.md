@@ -1,6 +1,6 @@
 # Handover note: The Way Derech Ha Yashar, weekly content
 
-Read this at the start of a new chat. It describes how Chris's weekly work is done, where everything lives and what is still open. (Last updated 3 December 2026, after Parashat Vayeshev 5787.)
+Read this at the start of a new chat. It describes how Chris's weekly work is done, where everything lives and what is still open. (Last updated 5 December 2026, after Parashat Miketz 5787 went live with the new card styles.)
 
 ## 1. What exists
 
@@ -22,7 +22,12 @@ Commit with `git -c user.name="Claude" -c user.email="noreply@anthropic.com" com
 
 1. **Write the week.** Use the `daily-aliyah` skill. Annual-cycle Aliyah boundaries, Hebrew verse numbering, dates Sunday (Aliyah 1) to Shabbat (Aliyah 7). Flag special Shabbatot (Rosh Chodesh, Chanukah and so on). No Scripture pasted means paraphrase with references, never quotes from memory. Each day needs `title` and `waSummary` (EN + AF); Aliyah 7 also needs `deeper`. Save as `data/5787-<parashah>.json` only after approval (see step 5).
 2. **WhatsApp texts:** `python3 tools/weekly/wa.py WEEK.json wa.json` (each message is 700 characters at most).
-3. **Image cards:** `python3 -I tools/weekly/make_cards.py OUTDIR assets/logo.png WEEK.json assets/photo/tallit-cutout.png`. This makes 28 cards: design A is dark, design B is light, and `-af` marks Afrikaans. The photo stands bottom right at the bigger size Chris chose (`PHOTO_H`, default 450), and it shrinks by itself on days with long headlines.
+3. **Image cards (new styles from Miketz 5787):** Chris found the old cards boring. Write a card-text file, `tools/weekly/cardtext/5787-<parashah>.json` (copy the Miketz one): per Aliyah and language, `big` + `small` (the closing line split into two punchy parts, for the bold style), `q` + `qh` (question to the reader in "you" form; `qh` is the highlighted end), and `side` + `sref` (short line + verse). Then run `python3 -I tools/weekly/make_cards_v2.py OUTDIR . WEEK.json CARDTEXT.json`. It makes, per Aliyah and language:
+   - `-bold`: huge block letters on a strong colour (Facebook);
+   - `-question`: big question with a highlighted word (**Telegram card**, and Facebook);
+   - `-menorah`: lit menorah + hook, only when `CHANUKAH_DAY1=YYYY-MM-DD` is set and the date falls in Chanukah (Facebook).
+
+   Each Aliyah (1 to 7) has its own colour set, so every day of the week looks different; Chris asked for this. `ROSH_CHODESH=date,date` adds a Rosh Chodesh tag. Send all the cards as separate files. The old `make_cards.py` (dark A / light B) still works if he wants it.
 4. **Review pages:** copy the week JSON into `data/` temporarily, run `ALIYAH_DATE=<each date> node tools/telegram.js preview > tg-<date>.txt`, remove it again, then run `python3 tools/weekly/pages.py WEEK.json wa.json TGDIR OUTDIR`. Publish the preview page and the WhatsApp + Telegram page as artifacts and send the cards **as separate files (never a zip)**.
 5. **After Chris approves:**
    - put the JSON in `data/`;
@@ -30,7 +35,7 @@ Commit with `git -c user.name="Claude" -c user.email="noreply@anthropic.com" com
    - copy the Telegram cards to `assets/cards/5787-<parashah>-<n>.jpg` (English) and `…-<n>-af.jpg` (Afrikaans);
    - run `node build.js`, then commit and push.
 
-   **Current pairing: the dark card (A) for English and the light card (B) for Afrikaans.** Chris sometimes sends the two cards he wants for a given night; then copy those to that day's two files.
+   **Telegram cards: the `-question` card in both languages** (since Miketz 5787; before that, dark A for English and light B for Afrikaans). Chris sometimes sends the two cards he wants for a given night; then copy those to that day's two files.
 6. **Deadline:** the week must be approved and live by **Saturday evening**, or Sunday's 00:01 Telegram post has nothing to send. Remind Chris before midnight on Saturday if it isn't.
 
 If Chris posts something to Telegram by hand, add that date to `telegram/posted.json` so it isn't posted twice.
