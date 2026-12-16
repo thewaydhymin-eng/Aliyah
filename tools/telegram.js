@@ -9,6 +9,8 @@
 // The channel is saved in telegram/channel.json, and posted days in telegram/posted.json.
 const fs = require('fs');
 const path = require('path');
+// GitHub's runners sometimes fail to reach Telegram over IPv6 ("fetch failed"); try IPv4 first.
+require('dns').setDefaultResultOrder('ipv4first');
 
 const MODE = process.argv[2] || 'preview';
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
@@ -32,14 +34,42 @@ const slugify = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace
 const readJSON = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : d);
 const writeJSON = (f, v) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(v, null, 2) + '\n'); };
 
+// Keeps trying until Telegram answers: a lost connection ("fetch failed"), a timeout,
+// "too many requests" (429) or a Telegram server error (5xx) is retried for up to 20 minutes,
+// waiting 10s, 20s, 30s … (at most 60s) between tries. Each message is retried on its own,
+// so a message that already went out is never sent again.
+// A real refusal from Telegram (wrong token, bot not in the group) stops at once.
+const RETRY_FOR_MS = 20 * 60 * 1000;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function api(method, body) {
   if (!TOKEN) throw new Error('The secret TELEGRAM_BOT_TOKEN is missing. Add it under Settings → Secrets and variables → Actions.');
-  const r = await fetch(`https://api.telegram.org/bot${TOKEN}/${method}`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}),
-  });
-  const j = await r.json();
-  if (!j.ok) throw new Error(`Telegram said: ${j.description || r.status}`);
-  return j.result;
+  const start = Date.now();
+  for (let attempt = 1; ; attempt++) {
+    let wait = Math.min(10000 * attempt, 60000), why;
+    try {
+      const r = await fetch(`https://api.telegram.org/bot${TOKEN}/${method}`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}),
+        signal: AbortSignal.timeout(30000),
+      });
+      const j = await r.json().catch(() => ({ ok: false, description: `HTTP ${r.status}` }));
+      if (j.ok) {
+        if (attempt > 1) console.log(`${method}: worked on try ${attempt}.`);
+        return j.result;
+      }
+      if (r.status === 429 || r.status >= 500) {
+        why = j.description || `HTTP ${r.status}`;
+        if (j.parameters && j.parameters.retry_after) wait = (j.parameters.retry_after + 1) * 1000;
+      } else {
+        throw Object.assign(new Error(`Telegram said: ${j.description || r.status}`), { final: true });
+      }
+    } catch (e) {
+      if (e.final) throw e;
+      why = e.cause && e.cause.code ? `${e.message} (${e.cause.code})` : e.message;
+    }
+    if (Date.now() - start + wait > RETRY_FOR_MS) throw new Error(`${method} still failing after ${attempt} tries: ${why}`);
+    console.log(`${method}: try ${attempt} failed (${why}). Trying again in ${Math.round(wait / 1000)}s …`);
+    await sleep(wait);
+  }
 }
 
 // ---- find today's Aliyah ----------------------------------------------------
