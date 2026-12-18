@@ -16,7 +16,8 @@ for a in w:
             if summ: parts.append(c["waSummary"])
             parts.append(f"• {c['questions'][0]['q']}" + (f"\n• {c['questions'][4]['q']}" if q5 else ''))
             parts.append(f"{LAB[L][0]} {c['actionOfDay']}")
-            parts.append(LAB[L][1])
+            # From Vayechi 5787: close with the day's teaser (answer only on Aliyah-a-Day) when there is one.
+            parts.append(f"*{c['teaser']}*\nhttps://thewayderech.co.za/aliyah-a-day" if c.get('teaser') else LAB[L][1])
             return "\n\n".join(parts)
         for args in ((True,), (False,), (False, False), (False, False, False)):
             t = make(*args)
