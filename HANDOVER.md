@@ -37,6 +37,8 @@ Commit with `git -c user.name="Claude" -c user.email="noreply@anthropic.com" com
 
    **Telegram format (from Vayechi 5787, Chris approved):** short post per language. Give every day a `teaser` (EN + AF): one line from the day's text that names the question on the website holding the answer, ending with a colon (e.g. “… See which one in question 2:”). With `teaser` present, `tools/telegram.js` posts blessing, hook, reference, `waSummary`, the 5th question, the Action Step with a “Done”/“Klaar” reply line, then the teaser and the link. Without it, the old long format is used.
 
+   **Facebook (from Vayechi 5787, Chris approved):** one post a day with the EN + AF cards together, caption from `python3 -I tools/weekly/fb.py WEEK.json OUTDIR` (both hooks, the 5th question with “Answer in the comments”, the teaser, no link in the post). The link goes in the first comment. Put each day's text in that day's Drive folder as a Google Doc “Facebook post - copy this”; the helper's instructions are in “How to post on Facebook (from 20 December)” in The Way Derech Cards. No Unicode bold. Suggested to Chris: one Reel a week from the Sabbath teaching.
+
    **Telegram cards: the `-question` card in both languages** (since Miketz 5787; before that, dark A for English and light B for Afrikaans). Chris sometimes sends the two cards he wants for a given night; then copy those to that day's two files.
 6. **Deadline:** the week must be approved and live by **Saturday evening**, or Sunday's 00:01 Telegram post has nothing to send. Remind Chris before midnight on Saturday if it isn't.
 
