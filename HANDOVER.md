@@ -39,6 +39,8 @@ Commit with `git -c user.name="Claude" -c user.email="noreply@anthropic.com" com
 
    **Facebook (from Vayechi 5787, Chris approved):** one post a day with the EN + AF cards together, caption from `python3 -I tools/weekly/fb.py WEEK.json OUTDIR` (both hooks, the 5th question with “Answer in the comments”, the teaser, no link in the post). The link goes in the first comment. Put each day's text in that day's Drive folder as a Google Doc “Facebook post - copy this”; the helper's instructions are in “How to post on Facebook (from 20 December)” in The Way Derech Cards. No Unicode bold. Suggested to Chris: one Reel a week from the Sabbath teaching.
 
+   **Facebook mini-blogs (from Vayechi 5787, Chris approved):** for each day also write a mini-blog (~230 words EN + AF in one post: bold-feeling first line, story from the text with verse refs, Brit Chadashah link, the 5th question, “Answer in the comments”, link in first comment) plus a modern-scene image prompt in Chris's style (burgundy and gold, warm cinematic light, space bottom right for the logo). Chris makes the image himself. Upload as “Facebook mini-blog - copy this” in each day folder. Source: tools/weekly/blogs/. Paraphrase only, no quotation marks around Scripture.
+
    **Telegram cards: the `-question` card in both languages** (since Miketz 5787; before that, dark A for English and light B for Afrikaans). Chris sometimes sends the two cards he wants for a given night; then copy those to that day's two files.
 6. **Deadline:** the week must be approved and live by **Saturday evening**, or Sunday's 00:01 Telegram post has nothing to send. Remind Chris before midnight on Saturday if it isn't.
 
