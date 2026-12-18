@@ -25,8 +25,10 @@ const LIMIT = 4096;
 const QUESTIONS = 2; // how many questions go into the Telegram post (the website shows all of them)
 
 const L = {
-  en: { ord: ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th'], act: 'Action', aod: 'Action Step of the Day', full: 'Full Aliyah' },
-  af: { ord: ['1ste', '2de', '3de', '4de', '5de', '6de', '7de'], act: 'Aksie', aod: 'Aksie van die Dag', full: 'Volledige Aliyah' },
+  en: { ord: ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th'], act: 'Action', aod: 'Action Step of the Day', full: 'Full Aliyah',
+        q: 'Today’s question', done: 'When you have done it, reply “Done” below.' },
+  af: { ord: ['1ste', '2de', '3de', '4de', '5de', '6de', '7de'], act: 'Aksie', aod: 'Aksie van die Dag', full: 'Volledige Aliyah',
+        q: 'Vandag se vraag', done: 'Wanneer jy dit gedoen het, antwoord “Klaar” hieronder.' },
 };
 
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -82,6 +84,21 @@ function todays() {
 // ---- build one language's post as Telegram HTML, split into parts if too long --
 function build(a, lang) {
   const c = a[lang], t = L[lang];
+  // Short format (from Vayechi 5787, approved by Chris): days with a teaser get one short post
+  // per language: blessing, hook, reference, one-line summary, the 5th question, the Action Step
+  // with a "Done" reply, and a teaser that sends readers to the full Aliyah on the website.
+  if (c.teaser) {
+    const q = (c.questions || [])[4];
+    return [[
+      `<b>${esc(c.blessing)}</b>`,
+      `<b>${esc(c.hook)}</b>`,
+      `Parashat ${esc(a.parashah)} · ${t.ord[a.aliyah - 1]} Aliyah\n${esc(a.ref)}`,
+      esc(c.waSummary || c.summary),
+      ...(q ? [`<b>${t.q}</b>\n${esc(q.q)} (${esc(q.ref)})`] : []),
+      `<b>${t.aod}</b>\n${esc(c.actionOfDay)}\n<i>${t.done}</i>`,
+      `<b>${esc(c.teaser)}</b>\n${SITE}`,
+    ].join('\n\n')];
+  }
   const head = [
     `<b>${esc(c.blessing)}</b>`,
     `<b>${esc(c.hook)}</b>`,
