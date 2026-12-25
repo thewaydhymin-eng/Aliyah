@@ -81,3 +81,11 @@ If Chris posts something to Telegram by hand, add that date to `telegram/posted.
   3. Then move the studies there, set the custom domain, redirect the old links and update the loader.
 - **Stream Deck / OBS (Sabbath teaching):** the four buttons are in the Stream Deck profile **Sabbat-lering**. Offered: linking that profile to OBS so it switches automatically. Not done yet.
 - **Facebook series:** planned earlier (two series a week, separate EN and AF posts). Waiting on Chris's sample posts and series names; posts are scheduled by hand in Meta Business Suite.
+
+## 7. New look and question style (from Shemot 5787, Chris approved 25 December 2026)
+
+- **Look:** brick header with the Hebrew Parashah name (`HEB` and `MEAN` in `src/widget.js`: add the coming Parashot), day strip, readings links, one red action block. Photo: `assets/photo/tallit-web.webp`.
+- **Questions start in the reader's own week.** Each question has `now` (an everyday scene), `answer` (what the text says) and one `key` line. No action under each question.
+- **One action a day** that he can do before closing the page, a different kind each day: `doNow` + `after` (for the person who hesitates), and optionally `message` (WhatsApp button), `say` (words to say aloud) or `timer` (seconds). `actionOfDay` is the full version for Telegram, WhatsApp and Facebook. Chris's test: would I do this myself?
+- `lead` = index of the day's main question (cards, Telegram, WhatsApp, Facebook). `quiet: true` leaves out the "Done" reply and share link (Shabbat). `haftarah` and `brit` hold the reading links.
+- Older weeks still display in the new look without changes.

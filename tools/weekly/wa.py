@@ -14,7 +14,7 @@ for a in w:
             parts = [f"*{c['title'].upper()}*\nParashat {a['parashah']}, {ORD[L][a['aliyah']-1]} Aliyah · {a['ref']}",
                      (bless(c["blessing"]) if fullbless else '*' + c['blessing'].split('!')[0] + '!*'), f"*{c['hook']}*"]
             if summ: parts.append(c["waSummary"])
-            parts.append(f"• {c['questions'][0]['q']}" + (f"\n• {c['questions'][4]['q']}" if q5 else ''))
+            parts.append(f"{c['questions'][a['lead']]['q']}" + (f"\n{c['questions'][a['lead']]['now']}" if q5 else '') if 'lead' in a else f"• {c['questions'][0]['q']}" + (f"\n• {c['questions'][4]['q']}" if q5 else ''))
             parts.append(f"{LAB[L][0]} {c['actionOfDay']}")
             # From Vayechi 5787: close with the day's teaser (answer only on Aliyah-a-Day) when there is one.
             parts.append(f"*{c['teaser']}*\nhttps://thewayderech.co.za/aliyah-a-day" if c.get('teaser') else LAB[L][1])

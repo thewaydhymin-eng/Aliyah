@@ -1,0 +1,962 @@
+[
+ {
+  "date": "2026-12-27",
+  "parashah": "Shemot",
+  "year": "5787",
+  "aliyah": 1,
+  "ref": "Shemot 1:1–17",
+  "lead": 3,
+  "haftarah": {
+   "ref": "Yeshayahu 27:6–28:13; 29:22–23",
+   "url": "https://www.sefaria.org/Isaiah.27.6-28.13?lang=bi"
+  },
+  "brit": {
+   "en": "Matthew 2:13–23",
+   "af": "Matteus 2:13–23",
+   "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A13-23&version=TLV"
+  },
+  "en": {
+   "title": "Do Your Children Know?",
+   "blessing": "Shavuah Tov! May this week’s first Aliyah open our mouths to tell the next generation what Elohim has done.",
+   "hook": "Yosef’s generation died, and a king arose who did not know him. What will your children not know?",
+   "summary": "The sons of Yisra’el who came to Egypt with Yaakov are named, seventy souls in all, with Yosef already there. Yosef, his brothers and that whole generation die, but the sons of Yisra’el are fruitful and multiply until the land is filled with them. A new king who did not know Yosef fears their numbers, sets taskmasters over them and makes their lives bitter with hard labour, yet the more they are afflicted, the more they increase. He then orders the midwives Shifrah and Puah to kill every newborn Hebrew boy, but they fear Elohim and let the boys live.",
+   "waSummary": "Yosef’s whole generation dies, a new king enslaves Yisra’el, and two midwives fear Elohim more than they fear Par’oh.",
+   "questions": [
+    {
+     "q": "What do your children really know about you?",
+     "ref": "1:8",
+     "now": "They know your phone’s code, your team and what makes you angry. Do they know about the time Elohim carried you?",
+     "answer": "Yosef kept Egypt alive through the famine. The new king did not know him.",
+     "key": [
+      "You can keep a house alive and still be a stranger in it."
+     ]
+    },
+    {
+     "q": "When did you become just a number?",
+     "ref": "1:9–11",
+     "now": "A new manager arrives. Fifteen years of your work, and he asks what it is you do here.",
+     "answer": "The new king looked at Yosef’s family and saw only how many they were, and what they might do.",
+     "key": [
+      "Where the story is lost, people become numbers. It happens in families too."
+     ]
+    },
+    {
+     "q": "What are you working so hard to leave behind?",
+     "ref": "Yeshayahu 29:22–23",
+     "now": "The house, the policy, the education. You are tired because you love them.",
+     "answer": "Yeshayahu says that when Yaakov sees his children, the work of Elohim’s hands, they will set His Name apart.",
+     "key": [
+      "They can spend what you leave them. What will they carry?"
+     ]
+    },
+    {
+     "q": "What have you never told them?",
+     "ref": "1:6",
+     "now": "The night you prayed because there was nothing else left. The bill that was paid. The thing you nearly threw away. You think they know. Have you ever said it?",
+     "answer": "Yosef died, and all his brothers, and that whole generation.",
+     "key": [
+      "One day that sentence will be about you. What you never told goes with you."
+     ]
+    },
+    {
+     "q": "Who carried you to where you stand today?",
+     "ref": "1:1–5",
+     "now": "A grandmother who prayed. An uncle who took you along. A friend who would not let you go.",
+     "answer": "Shemot opens with the names of the men who came to Egypt. The bricks come later.",
+     "key": [
+      "Egypt counted workers. The Torah wrote down names."
+     ]
+    }
+   ],
+   "doNow": "Send this to your child now. When the phone rings, tell the story. You need no preparation. You were there.",
+   "after": "Is your child in the next room? Put the phone down and go and knock. No children? Send it to someone younger whom you love.",
+   "closing": "",
+   "actionOfDay": "Send this to your child today: “Phone me tonight. I want to tell you what Elohim did for me. I have never told you this.” When the phone rings, tell the story.",
+   "teaser": "What do your children really know about you? That is question 1:",
+   "message": "Phone me tonight. I want to tell you what Elohim did for me. I have never told you this."
+  },
+  "af": {
+   "title": "Weet Jou Kinders?",
+   "blessing": "Shavuah Tov! Mag hierdie week se eerste Aliyah ons monde oopmaak om vir die volgende geslag te vertel wat Elohim gedoen het.",
+   "hook": "Yosef se geslag het gesterf, en ’n koning het opgestaan wat hom nie geken het nie. Wat sal jou kinders nie weet nie?",
+   "summary": "Die seuns van Yisra’el wat saam met Yaakov na Egipte gekom het, word by die naam genoem, sewentig siele altesaam, en Yosef was reeds daar. Yosef, sy broers en daardie hele geslag sterf, maar die kinders van Yisra’el is vrugbaar en vermeerder totdat die land vol is van hulle. ’n Nuwe koning wat Yosef nie geken het nie, vrees hulle getalle, stel slawedrywers oor hulle aan en maak hulle lewe bitter met harde arbeid, maar hoe meer hulle verdruk word, hoe meer neem hulle toe. Toe beveel hy die vroedvroue Shifrah en Puah om elke pasgebore Hebreeuse seuntjie dood te maak, maar hulle vrees Elohim en laat die seuntjies lewe.",
+   "waSummary": "Yosef se hele geslag sterf, ’n nuwe koning maak slawe van Yisra’el, en twee vroedvroue vrees Elohim meer as vir Par’oh.",
+   "questions": [
+    {
+     "q": "Wat weet jou kinders regtig van jou?",
+     "ref": "1:8",
+     "now": "Hulle ken jou foon se kode, jou span en wat jou kwaad maak. Weet hulle van die keer toe Elohim jou gedra het?",
+     "answer": "Yosef het Egipte deur die hongersnood aan die lewe gehou. Die nuwe koning het hom nie geken nie.",
+     "key": [
+      "Jy kan ’n huis aan die lewe hou en steeds ’n vreemdeling daarin wees."
+     ]
+    },
+    {
+     "q": "Wanneer het jy net ’n nommer geword?",
+     "ref": "1:9–11",
+     "now": "’n Nuwe bestuurder kom aan. Vyftien jaar se werk, en hy vra wat jy eintlik hier doen.",
+     "answer": "Die nuwe koning het na Yosef se familie gekyk en net gesien hoeveel hulle is, en wat hulle dalk kan doen.",
+     "key": [
+      "Waar die storie verlore gaan, word mense nommers. Dit gebeur in families ook."
+     ]
+    },
+    {
+     "q": "Wat werk jy so hard om na te laat?",
+     "ref": "Yeshayahu 29:22–23",
+     "now": "Die huis, die polis, die geleerdheid. Jy is moeg omdat jy hulle liefhet.",
+     "answer": "Yeshayahu sê wanneer Yaakov sy kinders sien, die werk van Elohim se hande, sal hulle Sy Naam apart stel.",
+     "key": [
+      "Wat jy nalaat, kan hulle uitgee. Wat sal hulle saamdra?"
+     ]
+    },
+    {
+     "q": "Wat het jy nog nooit vir hulle vertel nie?",
+     "ref": "1:6",
+     "now": "Die nag toe jy gebid het omdat daar niks anders oor was nie. Die rekening wat betaal is. Dit wat jy amper weggegooi het. Jy dink hulle weet. Het jy dit al ooit gesê?",
+     "answer": "Yosef het gesterf, en al sy broers, en daardie hele geslag.",
+     "key": [
+      "Eendag gaan daardie sin oor jou. Wat jy nooit vertel het nie, gaan saam met jou."
+     ]
+    },
+    {
+     "q": "Wie het jou gedra tot waar jy vandag staan?",
+     "ref": "1:1–5",
+     "now": "’n Ouma wat gebid het. ’n Oom wat jou saamgevat het. ’n Vriend wat jou nie wou los nie.",
+     "answer": "Shemot begin met die name van die manne wat na Egipte gekom het. Die stene kom later.",
+     "key": [
+      "Egipte het werkers getel. Die Torah het name opgeskryf."
+     ]
+    }
+   ],
+   "doNow": "Stuur nou hierdie vir jou kind. Wanneer die foon lui, vertel die storie. Jy hoef niks voor te berei nie. Jy was daar.",
+   "after": "Is jou kind in die volgende kamer? Sit die foon neer en gaan klop. Geen kinders nie? Stuur dit vir iemand jonger vir wie jy lief is.",
+   "closing": "",
+   "actionOfDay": "Stuur vandag vir jou kind: “Bel my vanaand. Ek wil jou vertel wat Elohim vir my gedoen het. Ek het jou dit nog nooit vertel nie.” Wanneer die foon lui, vertel die storie.",
+   "teaser": "Wat weet jou kinders regtig van jou? Dit is vraag 1:",
+   "message": "Bel my vanaand. Ek wil jou vertel wat Elohim vir my gedoen het. Ek het jou dit nog nooit vertel nie."
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "parashah": "Shemot",
+  "year": "5787",
+  "aliyah": 2,
+  "ref": "Shemot 1:18–2:10",
+  "lead": 1,
+  "haftarah": {
+   "ref": "Yeshayahu 27:6–28:13; 29:22–23",
+   "url": "https://www.sefaria.org/Isaiah.27.6-28.13?lang=bi"
+  },
+  "brit": {
+   "en": "Matthew 2:13–23",
+   "af": "Matteus 2:13–23",
+   "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A13-23&version=TLV"
+  },
+  "en": {
+   "title": "She Could Not Hide Him Any Longer",
+   "blessing": "Boker Tov! May today’s Aliyah give courage to everyone who lies awake over a child.",
+   "hook": "His mother hid him for three months. Then she could hide him no longer.",
+   "summary": "The king questions the midwives, and Elohim deals well with them and gives them households. Par’oh then orders that every newborn son be thrown into the Nile. A woman of the house of Levi hides her son for three months, then places him in a sealed basket among the reeds while his sister watches. Par’oh’s daughter finds him, has compassion on him, pays his own mother to nurse him, and names him Moshe.",
+   "waSummary": "Par’oh orders the sons into the Nile. A mother hides her boy, then sets him among the reeds in a sealed basket.",
+   "questions": [
+    {
+     "q": "What is the river in your child’s life?",
+     "ref": "1:22–2:2",
+     "now": "The screen behind the closed door. The friend you do not trust. The things he already knows that you never told him.",
+     "answer": "Par’oh ordered the sons into the Nile. One mother looked at her boy and hid him for three months.",
+     "key": [
+      "You can hide a child from the river for a while. Then he grows."
+     ]
+    },
+    {
+     "q": "When did you do everything, and it was still not enough?",
+     "ref": "2:3",
+     "now": "You paid for the school. You set the rules. You waited up. He still walked out of the door.",
+     "answer": "When she could no longer hide him, she sealed a basket with tar and pitch and set it among the reeds.",
+     "key": [
+      "She could seal the basket. She could not seal the river."
+     ]
+    },
+    {
+     "q": "What kind of world will your grandchildren get?",
+     "ref": "1:22; Matthew 2:13–15",
+     "now": "You switch off the news and look at the little one asleep on the couch.",
+     "answer": "Herod wanted Yeshua dead. Elohim sent Yosef with the child to Egypt, the land where Par’oh had once ordered Hebrew boys drowned.",
+     "key": [
+      "Elohim kept His Son safe in the last place you would have chosen."
+     ]
+    },
+    {
+     "q": "Who is watching over your child when you cannot?",
+     "ref": "2:4, 7–8",
+     "now": "The sister he phones when he will not speak to you. The uncle who takes him fishing.",
+     "answer": "His sister stood at a distance to see what would happen. At the right moment she stepped forward and spoke.",
+     "key": [
+      "You are not the only one standing at the river. Have you ever thanked the others?"
+     ]
+    },
+    {
+     "q": "What if the help comes from the wrong house?",
+     "ref": "2:5–10",
+     "now": "The teacher who does not believe what you believe. The boss who gave him a chance when nobody else would.",
+     "answer": "Par’oh’s daughter had compassion on the crying child, and paid his own mother to nurse him.",
+     "key": [
+      "Par’oh ordered the death of the boys. His own house paid for this one’s milk."
+     ]
+    }
+   ],
+   "doNow": "Open the photos on your phone. Find the child you worry about most. Look at that face, and say this aloud.",
+   "after": "It takes less than a minute. No children of your own? You know whose child needs it.",
+   "closing": "",
+   "actionOfDay": "Find the photo of the child you worry about most. Look at that face and pray aloud, by name: “I cannot seal the river. Please watch over this child.”",
+   "teaser": "What if the help comes from the wrong house? That is question 5:",
+   "say": "Elohim, this is … I cannot seal the river. Please watch over this child."
+  },
+  "af": {
+   "title": "Sy Kon Hom Nie Langer Wegsteek Nie",
+   "blessing": "Boker Tov! Mag vandag se Aliyah moed gee aan elkeen wat oor ’n kind wakker lê.",
+   "hook": "Sy ma het hom drie maande lank weggesteek. Toe kon sy hom nie langer wegsteek nie.",
+   "summary": "Die koning vra die vroedvroue uit, en Elohim doen goed aan hulle en gee vir hulle huisgesinne. Par’oh beveel toe dat elke pasgebore seun in die Nyl gegooi word. ’n Vrou uit die huis van Levi steek haar seun drie maande lank weg en sit hom dan in ’n verseëlde mandjie tussen die riete, terwyl sy suster kyk. Par’oh se dogter vind hom, kry hom jammer, betaal sy eie ma om hom te voed, en noem hom Moshe.",
+   "waSummary": "Par’oh laat die seuns in die Nyl gooi. ’n Ma steek haar seuntjie weg en sit hom dan in ’n verseëlde mandjie tussen die riete.",
+   "questions": [
+    {
+     "q": "Wat is die rivier in jou kind se lewe?",
+     "ref": "1:22–2:2",
+     "now": "Die skerm agter die toe deur. Die vriend wat jy nie vertrou nie. Die dinge wat hy klaar weet en wat jy hom nooit vertel het nie.",
+     "answer": "Par’oh het beveel dat die seuns in die Nyl gegooi word. Een ma het na haar seuntjie gekyk en hom drie maande lank weggesteek.",
+     "key": [
+      "Jy kan ’n kind ’n ruk lank vir die rivier wegsteek. Dan word hy groot."
+     ]
+    },
+    {
+     "q": "Wanneer het jy alles gedoen, en was dit steeds nie genoeg nie?",
+     "ref": "2:3",
+     "now": "Jy het vir die skool betaal. Jy het die reëls gemaak. Jy het wakker gebly. Hy het steeds by die deur uitgestap.",
+     "answer": "Toe sy hom nie langer kon wegsteek nie, het sy ’n mandjie met pik en teer verseël en dit tussen die riete neergesit.",
+     "key": [
+      "Sy kon die mandjie verseël. Die rivier kon sy nie."
+     ]
+    },
+    {
+     "q": "Watse wêreld gaan jou kleinkinders kry?",
+     "ref": "1:22; Matteus 2:13–15",
+     "now": "Jy sit die nuus af en kyk na die kleintjie wat op die bank lê en slaap.",
+     "answer": "Herodes wou Yeshua dood hê. Elohim het Yosef met die kind na Egipte gestuur, die land waar Par’oh eens beveel het dat Hebreeuse seuntjies verdrink word.",
+     "key": [
+      "Elohim het Sy Seun veilig bewaar op die laaste plek wat jy sou kies."
+     ]
+    },
+    {
+     "q": "Wie hou jou kind dop wanneer jy nie kan nie?",
+     "ref": "2:4, 7–8",
+     "now": "Die suster wat hy bel wanneer hy nie met jou wil praat nie. Die oom wat hom saamvat om te gaan visvang.",
+     "answer": "Sy suster het op ’n afstand gestaan om te sien wat gebeur. Op die regte oomblik het sy vorentoe gekom en gepraat.",
+     "key": [
+      "Jy staan nie alleen by die rivier nie. Het jy al ooit vir die ander dankie gesê?"
+     ]
+    },
+    {
+     "q": "Wat as die hulp uit die verkeerde huis kom?",
+     "ref": "2:5–10",
+     "now": "Die onderwyser wat nie glo wat jy glo nie. Die baas wat hom ’n kans gegee het toe niemand anders wou nie.",
+     "answer": "Par’oh se dogter het die huilende kind jammer gekry en sy eie ma betaal om hom te voed.",
+     "key": [
+      "Par’oh het die dood van die seuntjies beveel. Sy eie huis het vir hierdie een se melk betaal."
+     ]
+    }
+   ],
+   "doNow": "Maak die foto’s op jou foon oop. Soek die kind oor wie jy die meeste bekommerd is. Kyk na daardie gesig en sê dit hardop.",
+   "after": "Dit vat minder as ’n minuut. Het jy nie self kinders nie? Jy weet wie se kind dit nodig het.",
+   "closing": "",
+   "actionOfDay": "Soek die foto van die kind oor wie jy die meeste bekommerd is. Kyk na daardie gesig en bid hardop, by die naam: “Ek kan nie die rivier verseël nie. Waak asseblief oor hierdie kind.”",
+   "teaser": "Wat as die hulp uit die verkeerde huis kom? Dit is vraag 5:",
+   "say": "Elohim, dit is … Ek kan nie die rivier verseël nie. Waak asseblief oor hierdie kind."
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "parashah": "Shemot",
+  "year": "5787",
+  "aliyah": 3,
+  "ref": "Shemot 2:11–25",
+  "lead": 4,
+  "haftarah": {
+   "ref": "Yeshayahu 27:6–28:13; 29:22–23",
+   "url": "https://www.sefaria.org/Isaiah.27.6-28.13?lang=bi"
+  },
+  "brit": {
+   "en": "Matthew 2:13–23",
+   "af": "Matteus 2:13–23",
+   "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A13-23&version=TLV"
+  },
+  "en": {
+   "title": "What You Buried",
+   "blessing": "Boker Tov! May today’s Aliyah bring into the open what we have carried alone.",
+   "hook": "Moshe looked this way and that, saw nobody, and buried a man in the sand.",
+   "summary": "Moshe goes out to his brothers, sees an Egyptian beating a Hebrew, kills him and hides him in the sand. The next day it is known, and when Par’oh seeks his life he flees to Midyan. There he defends the daughters of the priest at a well, marries Tzipporah and names his son Gershom. The king of Egypt dies, Yisra’el groans under slavery, and Elohim hears, remembers His covenant, sees and knows.",
+   "waSummary": "Moshe kills an Egyptian, buries him in the sand and flees to Midyan. Yisra’el groans, and Elohim hears.",
+   "questions": [
+    {
+     "q": "What do you do when nobody is looking?",
+     "ref": "2:11–12",
+     "now": "You clear the history. You turn the screen away. You leave out that amount when someone at home asks.",
+     "answer": "Moshe looked both ways, saw no one, killed the Egyptian and hid him in the sand.",
+     "key": [
+      "By the next day it was known. Sand does not keep secrets."
+     ]
+    },
+    {
+     "q": "When were you right, and still did wrong?",
+     "ref": "2:11–14",
+     "now": "You were right about the facts. Then you said that other thing, in front of the children.",
+     "answer": "Moshe saw a Hebrew being beaten. The next day another Hebrew asked if he meant to kill him too.",
+     "key": [
+      "Nobody spoke about the beating any more. They spoke about what he had done."
+     ]
+    },
+    {
+     "q": "Can Elohim still use you after that?",
+     "ref": "2:14–15; Acts 7:35",
+     "now": "The divorce. The business that went under. The year that nobody in the family mentions.",
+     "answer": "Moshe fled. Stephen says that Elohim sent this very man, the one they had rejected, as ruler and redeemer.",
+     "key": [
+      "The man who ran away was the man Elohim sent back."
+     ]
+    },
+    {
+     "q": "Where do you feel like a stranger?",
+     "ref": "2:21–22",
+     "now": "A new town. A new job. The only one at the family table who keeps Shabbat.",
+     "answer": "Moshe named his son Gershom, because he had become a stranger in a foreign land.",
+     "key": [
+      "He did not pretend. He said it every time he called his son."
+     ]
+    },
+    {
+     "q": "Does Elohim hear you when nothing changes?",
+     "ref": "2:23–25",
+     "now": "The same debt. The same test results. The same prayer, for the third year.",
+     "answer": "The king died, and the slavery stayed. Yisra’el groaned. Elohim heard, He remembered His covenant, He saw, and He knew.",
+     "key": [
+      "They could not see it yet, but they had been heard."
+     ]
+    }
+   ],
+   "doNow": "Go where you are alone: the car, the bathroom, the garden. Say one true sentence to Elohim, aloud.",
+   "after": "Do not make it sound better. Yisra’el only groaned, and He heard.",
+   "closing": "",
+   "actionOfDay": "Go where you are alone and say one true sentence to Elohim, aloud: “Elohim, I am tired of …” Yisra’el only groaned, and He heard.",
+   "teaser": "Can Elohim still use you after what you did? That is question 3:",
+   "say": "Elohim, I am tired of …"
+  },
+  "af": {
+   "title": "Wat Jy Begrawe Het",
+   "blessing": "Boker Tov! Mag vandag se Aliyah aan die lig bring wat ons alleen gedra het.",
+   "hook": "Moshe het rondgekyk, niemand gesien nie, en ’n man in die sand begrawe.",
+   "summary": "Moshe gaan uit na sy broers, sien hoe ’n Egiptenaar ’n Hebreër slaan, slaan hom dood en steek hom in die sand weg. Die volgende dag weet mense daarvan, en toe Par’oh hom wil doodmaak, vlug hy na Midyan. Daar help hy die priester se dogters by ’n put, trou met Tzipporah en noem sy seun Gershom. Die koning van Egipte sterf, Yisra’el sug onder die slawerny, en Elohim hoor, onthou Sy verbond, sien en weet.",
+   "waSummary": "Moshe slaan ’n Egiptenaar dood, begrawe hom in die sand en vlug na Midyan. Yisra’el sug, en Elohim hoor.",
+   "questions": [
+    {
+     "q": "Wat doen jy wanneer niemand kyk nie?",
+     "ref": "2:11–12",
+     "now": "Jy vee die geskiedenis uit. Jy draai die skerm weg. Jy laat daardie bedrag uit wanneer iemand by die huis vra.",
+     "answer": "Moshe het na albei kante gekyk, niemand gesien nie, die Egiptenaar doodgeslaan en hom in die sand weggesteek.",
+     "key": [
+      "Die volgende dag het mense geweet. Sand hou nie geheime nie."
+     ]
+    },
+    {
+     "q": "Wanneer was jy reg, en het jy steeds verkeerd gedoen?",
+     "ref": "2:11–14",
+     "now": "Jy was reg oor die feite. Toe sê jy daardie ander ding, voor die kinders.",
+     "answer": "Moshe het gesien hoe ’n Hebreër geslaan word. Die volgende dag het ’n ander Hebreër gevra of hy hom ook wil doodmaak.",
+     "key": [
+      "Niemand het meer oor die slanery gepraat nie. Hulle het gepraat oor wat hy gedoen het."
+     ]
+    },
+    {
+     "q": "Kan Elohim jou ná dít nog gebruik?",
+     "ref": "2:14–15; Handelinge 7:35",
+     "now": "Die egskeiding. Die besigheid wat ondergegaan het. Die jaar waaroor niemand in die familie praat nie.",
+     "answer": "Moshe het gevlug. Stefanus sê dat Elohim juis hierdie man, die een wat hulle verwerp het, as leier en verlosser gestuur het.",
+     "key": [
+      "Die man wat weggehardloop het, is die man wat Elohim teruggestuur het."
+     ]
+    },
+    {
+     "q": "Waar voel jy soos ’n vreemdeling?",
+     "ref": "2:21–22",
+     "now": "’n Nuwe dorp. ’n Nuwe werk. Die enigste een aan die familietafel wat Shabbat hou.",
+     "answer": "Moshe het sy seun Gershom genoem, omdat hy ’n vreemdeling in ’n vreemde land geword het.",
+     "key": [
+      "Hy het nie voorgegee nie. Hy het dit gesê elke keer as hy sy seun geroep het."
+     ]
+    },
+    {
+     "q": "Hoor Elohim jou wanneer niks verander nie?",
+     "ref": "2:23–25",
+     "now": "Dieselfde skuld. Dieselfde toetsuitslae. Dieselfde gebed, vir die derde jaar.",
+     "answer": "Die koning het gesterf, en die slawerny het gebly. Yisra’el het gesug. Elohim het gehoor, Hy het Sy verbond onthou, Hy het gesien, en Hy het geweet.",
+     "key": [
+      "Hulle kon dit nog nie sien nie, maar hulle is gehoor."
+     ]
+    }
+   ],
+   "doNow": "Gaan waar jy alleen is: die motor, die badkamer, die tuin. Sê een ware sin vir Elohim, hardop.",
+   "after": "Moenie dit mooier laat klink nie. Yisra’el het net gesug, en Hy het gehoor.",
+   "closing": "",
+   "actionOfDay": "Gaan waar jy alleen is en sê een ware sin vir Elohim, hardop: “Elohim, ek is moeg vir …” Yisra’el het net gesug, en Hy het gehoor.",
+   "teaser": "Kan Elohim jou nog gebruik ná wat jy gedoen het? Dit is vraag 3:",
+   "say": "Elohim, ek is moeg vir …"
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "parashah": "Shemot",
+  "year": "5787",
+  "aliyah": 4,
+  "ref": "Shemot 3:1–15",
+  "lead": 0,
+  "haftarah": {
+   "ref": "Yeshayahu 27:6–28:13; 29:22–23",
+   "url": "https://www.sefaria.org/Isaiah.27.6-28.13?lang=bi"
+  },
+  "brit": {
+   "en": "Matthew 2:13–23",
+   "af": "Matteus 2:13–23",
+   "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A13-23&version=TLV"
+  },
+  "en": {
+   "title": "He Turned Aside",
+   "blessing": "Boker Tov! May today’s Aliyah make us stop long enough to hear our name.",
+   "hook": "Elohim saw Moshe turn aside to look. Then He called his name.",
+   "summary": "While Moshe tends the flock of his father-in-law, he sees a bush that burns and is not consumed, and he turns aside to look. Elohim calls him by name, tells him to take off his sandals on holy ground, and says that He has seen the affliction of His people and has come down to deliver them. He sends Moshe to Par’oh and promises to be with him. When Moshe asks for His Name, Elohim answers Ehyeh Asher Ehyeh, and says that יהוה is His Name forever.",
+   "waSummary": "Moshe turns aside to look at a burning bush. Elohim calls him by name, sends him to Par’oh and gives His Name.",
+   "questions": [
+    {
+     "q": "When last did you stop?",
+     "ref": "3:1–4",
+     "now": "You watch a film with your phone in your hand. You eat standing. You have not finished one thought today.",
+     "answer": "Moshe was at work with the sheep. He turned aside to look at the bush. When יהוה saw that he turned aside, He called him.",
+     "key": [
+      "The bush was already burning. The call came when he stopped."
+     ]
+    },
+    {
+     "q": "Who knows how things really are with you?",
+     "ref": "3:7–8",
+     "now": "People ask how you are. You say, fine, thanks. You have become good at it.",
+     "answer": "Elohim said that He had seen their affliction, heard their cry and knew their pain, and that He had come down to deliver them.",
+     "key": [
+      "You do not have to brief Him. He has seen it."
+     ]
+    },
+    {
+     "q": "Whose number can you not delete from your phone?",
+     "ref": "3:6; Mark 12:26–27",
+     "now": "The empty chair at the table. The voice note you still keep.",
+     "answer": "At the bush, Elohim called Himself the Elohim of Avraham, Yitzchak and Yaakov. Yeshua pointed to that bush to show that the dead are raised.",
+     "key": [
+      "They had been in the grave for generations, and Elohim still called Himself theirs."
+     ]
+    },
+    {
+     "q": "Who are you to do something like that?",
+     "ref": "3:11–12",
+     "now": "I never studied. I am too old. They know my past.",
+     "answer": "Moshe asked who he was to go to Par’oh. Elohim answered that He would be with him.",
+     "key": [
+      "Moshe asked about himself. Elohim spoke about Himself."
+     ]
+    },
+    {
+     "q": "Do you know Him by Name?",
+     "ref": "3:13–15",
+     "now": "You have a name saved for the plumber, the bank and the doctor.",
+     "answer": "Moshe asked what he should tell the people. Elohim gave His Name, יהוה, to be remembered from generation to generation.",
+     "key": [
+      "He gave His Name so that people would use it to call on Him."
+     ]
+    }
+   ],
+   "doNow": "Take off your shoes. Press start, turn the phone face down, and be quiet before Elohim for three minutes.",
+   "after": "Ask for nothing. When your thoughts run off to work, turn back. Moshe also had sheep to look after.",
+   "closing": "",
+   "actionOfDay": "Take off your shoes, turn your phone face down, and be quiet before Elohim for three minutes. Ask for nothing.",
+   "teaser": "Whose number can you not delete from your phone? That is question 3:",
+   "timer": 180
+  },
+  "af": {
+   "title": "Hy Het Uitgedraai",
+   "blessing": "Boker Tov! Mag vandag se Aliyah ons lank genoeg laat stilstaan om ons naam te hoor.",
+   "hook": "Elohim het gesien dat Moshe uitdraai om te kyk. Toe roep Hy hom op sy naam.",
+   "summary": "Terwyl Moshe sy skoonpa se kleinvee oppas, sien hy ’n bos wat brand en nie verteer word nie, en hy draai uit om te kyk. Elohim roep hom op sy naam, sê vir hom om sy sandale op heilige grond uit te trek, en sê dat Hy die ellende van Sy volk gesien het en neergekom het om hulle te verlos. Hy stuur Moshe na Par’oh en belowe om by hom te wees. Toe Moshe na Sy Naam vra, antwoord Elohim Ehyeh Asher Ehyeh, en sê dat יהוה vir ewig Sy Naam is.",
+   "waSummary": "Moshe draai uit om na ’n brandende bos te kyk. Elohim roep hom op sy naam, stuur hom na Par’oh en gee Sy Naam.",
+   "questions": [
+    {
+     "q": "Wanneer laas het jy stilgestaan?",
+     "ref": "3:1–4",
+     "now": "Jy kyk ’n fliek met jou foon in jou hand. Jy eet staande. Jy het vandag nog nie een gedagte klaar gedink nie.",
+     "answer": "Moshe was by die werk met die skape. Hy het uitgedraai om na die bos te kyk. Toe יהוה sien dat hy uitdraai, het Hy hom geroep.",
+     "key": [
+      "Die bos het klaar gebrand. Die roepstem het gekom toe hy stilstaan."
+     ]
+    },
+    {
+     "q": "Wie weet hoe dit regtig met jou gaan?",
+     "ref": "3:7–8",
+     "now": "Mense vra hoe dit gaan. Jy sê goed, dankie. Jy het al goed geword daarmee.",
+     "answer": "Elohim het gesê dat Hy hulle ellende gesien het, hulle hulpgeroep gehoor het en hulle smart ken, en dat Hy neergekom het om hulle te verlos.",
+     "key": [
+      "Jy hoef Hom nie in te lig nie. Hy het dit gesien."
+     ]
+    },
+    {
+     "q": "Wie se nommer kan jy nie van jou foon afhaal nie?",
+     "ref": "3:6; Markus 12:26–27",
+     "now": "Die leë stoel aan die tafel. Die stemboodskap wat jy nog bêre.",
+     "answer": "By die bos het Elohim Homself die Elohim van Avraham, Yitzchak en Yaakov genoem. Yeshua het na daardie bos verwys om te wys dat die dooies opgewek word.",
+     "key": [
+      "Hulle was al geslagte lank in die graf, en Elohim het Homself steeds hulle s’n genoem."
+     ]
+    },
+    {
+     "q": "Wie is jy om so iets te doen?",
+     "ref": "3:11–12",
+     "now": "Ek het nooit studeer nie. Ek is te oud. Hulle ken my verlede.",
+     "answer": "Moshe het gevra wie hy is om na Par’oh te gaan. Elohim het geantwoord dat Hy by hom sal wees.",
+     "key": [
+      "Moshe het oor homself gevra. Elohim het oor Homself gepraat."
+     ]
+    },
+    {
+     "q": "Ken jy Hom op Sy Naam?",
+     "ref": "3:13–15",
+     "now": "Jy het ’n naam gestoor vir die loodgieter, die bank en die dokter.",
+     "answer": "Moshe het gevra wat hy vir die volk moet sê. Elohim het Sy Naam gegee, יהוה, om van geslag tot geslag onthou te word.",
+     "key": [
+      "Hy het Sy Naam gegee sodat mense Hom daarop kan aanroep."
+     ]
+    }
+   ],
+   "doNow": "Trek jou skoene uit. Druk begin, draai die foon op sy gesig, en wees drie minute lank stil voor Elohim.",
+   "after": "Vra vir niks. Wanneer jou gedagtes werk toe hardloop, draai terug. Moshe het ook skape gehad om op te pas.",
+   "closing": "",
+   "actionOfDay": "Trek jou skoene uit, draai jou foon op sy gesig, en wees drie minute lank stil voor Elohim. Vra vir niks.",
+   "teaser": "Wie se nommer kan jy nie van jou foon afhaal nie? Dit is vraag 3:",
+   "timer": 180
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "parashah": "Shemot",
+  "year": "5787",
+  "aliyah": 5,
+  "ref": "Shemot 3:16–4:17",
+  "lead": 3,
+  "haftarah": {
+   "ref": "Yeshayahu 27:6–28:13; 29:22–23",
+   "url": "https://www.sefaria.org/Isaiah.27.6-28.13?lang=bi"
+  },
+  "brit": {
+   "en": "Matthew 2:13–23",
+   "af": "Matteus 2:13–23",
+   "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A13-23&version=TLV"
+  },
+  "en": {
+   "title": "What Is in Your Hand?",
+   "blessing": "Boker Tov! May today’s Aliyah show us what Elohim has already placed in our hands.",
+   "hook": "Moshe said they would not believe him. Elohim asked what he had in his hand.",
+   "summary": "Elohim sends Moshe to the elders of Yisra’el and says that the king will not let them go except by a mighty hand. Moshe objects that they will not believe him, and Elohim gives him signs with his staff, his hand and water from the Nile. Moshe says he is slow of speech and then asks Elohim to send someone else, and the anger of יהוה burns against him. Elohim appoints his brother Aharon to speak for him and tells him to take the staff.",
+   "waSummary": "Moshe gives one objection after another. Elohim answers each one, until Moshe asks Him to send someone else.",
+   "questions": [
+    {
+     "q": "What can you do that you no longer notice?",
+     "ref": "4:2–5",
+     "now": "You can fix a car. You can bake. You understand a contract. You own a bakkie.",
+     "answer": "Moshe was holding a shepherd’s staff. Elohim used that staff as the first sign.",
+     "key": [
+      "You call it ordinary because you hold it every day."
+     ]
+    },
+    {
+     "q": "What is your favourite excuse?",
+     "ref": "4:10–12",
+     "now": "I am not a speaker. I am too busy. Somebody else does it better.",
+     "answer": "Moshe said he was slow of speech. Elohim asked him who makes a man’s mouth.",
+     "key": [
+      "Elohim knew about that mouth before He called him."
+     ]
+    },
+    {
+     "q": "Whom have you not phoned because you have no words?",
+     "ref": "4:12; Matthew 10:19–20",
+     "now": "His wife died three weeks ago. You keep meaning to call.",
+     "answer": "Elohim promised to teach Moshe what to say. Yeshua promised His disciples words when they were brought before rulers.",
+     "key": [
+      "The words were promised to people who went."
+     ]
+    },
+    {
+     "q": "When does “I can’t” become “I won’t”?",
+     "ref": "4:13–14",
+     "now": "You have been praying about it for a year. You have known the answer for eleven months.",
+     "answer": "Elohim answered one objection after another. When Moshe asked Him to send someone else, His anger burned.",
+     "key": [
+      "He answered the weakness. The refusal made Him angry."
+     ]
+    },
+    {
+     "q": "Who is already on the way to help you?",
+     "ref": "4:14–16",
+     "now": "You think you will have to do it alone, so you do not begin.",
+     "answer": "Elohim said that Aharon was already coming to meet him, and that Aharon would speak for him.",
+     "key": [
+      "Help was on the road while Moshe was still arguing."
+     ]
+    }
+   ],
+   "doNow": "Someone you know needs what you can do. Phone them today. Do not type. Say this.",
+   "after": "Nobody comes to mind? Think of the last person who told you: I don’t know how I am going to manage.",
+   "closing": "",
+   "actionOfDay": "Someone you know needs what you can do. Phone them today, do not type, and say: “I can help you with that. When does it suit you?”",
+   "teaser": "What can you do that you no longer notice? That is question 1:",
+   "say": "I can help you with that. When does it suit you?"
+  },
+  "af": {
+   "title": "Wat Is in Jou Hand?",
+   "blessing": "Boker Tov! Mag vandag se Aliyah ons wys wat Elohim reeds in ons hande gesit het.",
+   "hook": "Moshe het gesê hulle sal hom nie glo nie. Elohim het gevra wat hy in sy hand het.",
+   "summary": "Elohim stuur Moshe na die oudstes van Yisra’el en sê dat die koning hulle nie sal laat gaan nie, behalwe deur ’n sterk hand. Moshe sê hulle sal hom nie glo nie, en Elohim gee hom tekens met sy staf, sy hand en water uit die Nyl. Moshe sê hy is swaar van tong en vra dan dat Elohim iemand anders stuur, en die toorn van יהוה ontvlam teen hom. Elohim stel sy broer Aharon aan om namens hom te praat en sê vir hom om die staf saam te neem.",
+   "waSummary": "Moshe bring die een beswaar ná die ander. Elohim beantwoord elkeen, totdat Moshe vra dat Hy iemand anders stuur.",
+   "questions": [
+    {
+     "q": "Wat kan jy doen wat jy nie meer raaksien nie?",
+     "ref": "4:2–5",
+     "now": "Jy kan ’n kar regmaak. Jy kan bak. Jy verstaan ’n kontrak. Jy het ’n bakkie.",
+     "answer": "Moshe het ’n herderstaf vasgehou. Elohim het daardie staf as die eerste teken gebruik.",
+     "key": [
+      "Jy noem dit gewoon omdat jy dit elke dag vashou."
+     ]
+    },
+    {
+     "q": "Wat is jou gunstelingverskoning?",
+     "ref": "4:10–12",
+     "now": "Ek is nie ’n spreker nie. Ek is te besig. Iemand anders doen dit beter.",
+     "answer": "Moshe het gesê hy is swaar van tong. Elohim het hom gevra wie ’n mens se mond maak.",
+     "key": [
+      "Elohim het van daardie mond geweet voordat Hy hom geroep het."
+     ]
+    },
+    {
+     "q": "Vir wie het jy nog nie gebel nie omdat jy nie woorde het nie?",
+     "ref": "4:12; Matteus 10:19–20",
+     "now": "Sy vrou is drie weke gelede oorlede. Jy bly van plan om te bel.",
+     "answer": "Elohim het belowe om Moshe te leer wat hy moet sê. Yeshua het Sy dissipels woorde belowe wanneer hulle voor heersers gebring word.",
+     "key": [
+      "Die woorde is belowe aan mense wat gegaan het."
+     ]
+    },
+    {
+     "q": "Wanneer word “ek kan nie” “ek wil nie”?",
+     "ref": "4:13–14",
+     "now": "Jy bid al ’n jaar daaroor. Jy weet al elf maande wat die antwoord is.",
+     "answer": "Elohim het die een beswaar ná die ander beantwoord. Toe Moshe vra dat Hy iemand anders stuur, het Sy toorn ontvlam.",
+     "key": [
+      "Hy het die swakheid beantwoord. Die weiering het Hom kwaad gemaak."
+     ]
+    },
+    {
+     "q": "Wie is klaar op pad om jou te help?",
+     "ref": "4:14–16",
+     "now": "Jy dink jy gaan dit alleen moet doen, en daarom begin jy nie.",
+     "answer": "Elohim het gesê dat Aharon reeds op pad is om hom te ontmoet, en dat Aharon namens hom sal praat.",
+     "key": [
+      "Die hulp was op pad terwyl Moshe nog gestry het."
+     ]
+    }
+   ],
+   "doNow": "Iemand wat jy ken, het nodig wat jy kan doen. Bel hulle vandag. Moenie tik nie. Sê dit.",
+   "after": "Kom niemand by jou op nie? Dink aan die laaste mens wat vir jou gesê het: ek weet nie hoe ek dit gaan regkry nie.",
+   "closing": "",
+   "actionOfDay": "Iemand wat jy ken, het nodig wat jy kan doen. Bel hulle vandag, moenie tik nie, en sê: “Ek kan jou daarmee help. Wanneer pas dit jou?”",
+   "teaser": "Wat kan jy doen wat jy nie meer raaksien nie? Dit is vraag 1:",
+   "say": "Ek kan jou daarmee help. Wanneer pas dit jou?"
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "parashah": "Shemot",
+  "year": "5787",
+  "aliyah": 6,
+  "ref": "Shemot 4:18–31",
+  "lead": 0,
+  "haftarah": {
+   "ref": "Yeshayahu 27:6–28:13; 29:22–23",
+   "url": "https://www.sefaria.org/Isaiah.27.6-28.13?lang=bi"
+  },
+  "brit": {
+   "en": "Matthew 2:13–23",
+   "af": "Matteus 2:13–23",
+   "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A13-23&version=TLV"
+  },
+  "en": {
+   "title": "First at Home",
+   "blessing": "Boker Tov! As Shabbat begins tonight, may today’s Aliyah bring peace into our own homes first.",
+   "hook": "Moshe was on his way with a word for Par’oh. His own house was not yet in order.",
+   "summary": "Moshe takes his wife and sons and sets out for Egypt with the staff of Elohim in his hand. He must tell Par’oh that Yisra’el is Elohim’s firstborn son. At a lodging place on the way, יהוה meets him and seeks to put him to death, until Tzipporah circumcises her son. Aharon meets Moshe at the mountain of Elohim, they gather the elders, and the people believe and bow down.",
+   "waSummary": "On the way to Egypt, Moshe’s own son is still uncircumcised, and Tzipporah acts. Then Aharon comes to meet him.",
+   "questions": [
+    {
+     "q": "Who gets the best of you, and who gets what is left?",
+     "ref": "4:24–26",
+     "now": "Patient with the client. Friendly at the gathering. At home you answer without looking up.",
+     "answer": "Moshe carried a warning about Elohim’s firstborn son. On the road, his own son had not been circumcised, and only when Tzipporah did it was the danger over.",
+     "key": [
+      "He had a word for Par’oh’s house. His own house could not wait."
+     ]
+    },
+    {
+     "q": "Who told you what you are worth?",
+     "ref": "4:22–23",
+     "now": "Your salary. Your title. A father who never said well done.",
+     "answer": "Egypt used them as slaves. Elohim called them His son, His firstborn.",
+     "key": [
+      "They were still slaves on the day He said it."
+     ]
+    },
+    {
+     "q": "Whom are you still running from?",
+     "ref": "4:19; Matthew 2:19–20",
+     "now": "The man who humiliated you retired years ago. You still hear his voice.",
+     "answer": "Elohim told Moshe that the men who sought his life were dead. Yosef was told the same about those who sought the life of the child Yeshua.",
+     "key": [
+      "You may be hiding from someone who is no longer looking for you."
+     ]
+    },
+    {
+     "q": "Who needs to see your face?",
+     "ref": "4:27–28",
+     "now": "Your brother. You sent him a thumbs-up on his birthday.",
+     "answer": "Elohim told Aharon to go and meet Moshe in the wilderness. He went, found him and kissed him.",
+     "key": [
+      "Aharon went himself."
+     ]
+    },
+    {
+     "q": "Who has seen what you are going through?",
+     "ref": "4:29–31",
+     "now": "They ask how you are while they are already walking past.",
+     "answer": "The people heard that יהוה had seen their affliction. They bowed down and worshipped.",
+     "key": [
+      "Not one brick had been lifted yet. It was enough to know that He had seen."
+     ]
+    }
+   ],
+   "doNow": "Before Shabbat begins tonight, go to someone in your own house and say this.",
+   "after": "Then stop. No “but”, and no explanation. Do you live alone? Phone the person before sunset.",
+   "closing": "",
+   "actionOfDay": "Before Shabbat begins tonight, go to someone in your own house and say: “I was wrong about … I am sorry.” Then stop. No “but”.",
+   "teaser": "Whom are you still running from? That is question 3:",
+   "say": "I was wrong about … I am sorry."
+  },
+  "af": {
+   "title": "Eers by die Huis",
+   "blessing": "Boker Tov! Nou dat Shabbat vanaand begin, mag vandag se Aliyah eerste in ons eie huise vrede bring.",
+   "hook": "Moshe was op pad met ’n woord vir Par’oh. Sy eie huis was nog nie in orde nie.",
+   "summary": "Moshe neem sy vrou en seuns en vertrek na Egipte met die staf van Elohim in sy hand. Hy moet vir Par’oh sê dat Yisra’el Elohim se eersgebore seun is. By ’n slaapplek langs die pad kom יהוה hom teë en wil hom doodmaak, totdat Tzipporah haar seun besny. Aharon ontmoet Moshe by die berg van Elohim, hulle bring die oudstes bymekaar, en die volk glo en buig neer.",
+   "waSummary": "Op pad na Egipte is Moshe se eie seun nog nie besny nie, en Tzipporah tree op. Toe kom Aharon hom tegemoet.",
+   "questions": [
+    {
+     "q": "Wie kry die beste van jou, en wie kry wat oorbly?",
+     "ref": "4:24–26",
+     "now": "Geduldig met die kliënt. Vriendelik by die byeenkoms. By die huis antwoord jy sonder om op te kyk.",
+     "answer": "Moshe het ’n waarskuwing oor Elohim se eersgebore seun gedra. Op die pad was sy eie seun nog nie besny nie, en eers toe Tzipporah dit doen, was die gevaar verby.",
+     "key": [
+      "Hy het ’n woord vir Par’oh se huis gehad. Sy eie huis kon nie wag nie."
+     ]
+    },
+    {
+     "q": "Wie het vir jou gesê wat jy werd is?",
+     "ref": "4:22–23",
+     "now": "Jou salaris. Jou titel. ’n Pa wat nooit mooi so gesê het nie.",
+     "answer": "Egipte het hulle as slawe gebruik. Elohim het hulle Sy seun genoem, Sy eersgeborene.",
+     "key": [
+      "Hulle was nog slawe op die dag toe Hy dit gesê het."
+     ]
+    },
+    {
+     "q": "Vir wie hardloop jy nog weg?",
+     "ref": "4:19; Matteus 2:19–20",
+     "now": "Die man wat jou verneder het, het jare gelede afgetree. Jy hoor nog sy stem.",
+     "answer": "Elohim het vir Moshe gesê dat die manne wat sy lewe gesoek het, dood is. Vir Yosef is dieselfde gesê oor dié wat die kind Yeshua se lewe gesoek het.",
+     "key": [
+      "Dalk kruip jy weg vir iemand wat jou nie meer soek nie."
+     ]
+    },
+    {
+     "q": "Wie het nodig om jou gesig te sien?",
+     "ref": "4:27–28",
+     "now": "Jou broer. Jy het op sy verjaarsdag vir hom ’n duimpie gestuur.",
+     "answer": "Elohim het vir Aharon gesê om Moshe in die woestyn tegemoet te gaan. Hy het gegaan, hom gekry en hom gesoen.",
+     "key": [
+      "Aharon het self gegaan."
+     ]
+    },
+    {
+     "q": "Wie het gesien waardeur jy gaan?",
+     "ref": "4:29–31",
+     "now": "Hulle vra hoe dit gaan terwyl hulle klaar verbystap.",
+     "answer": "Die volk het gehoor dat יהוה hulle ellende gesien het. Hulle het neergebuig en aanbid.",
+     "key": [
+      "Nog nie een steen se las is weggeneem nie. Dit was genoeg om te weet dat Hy gesien het."
+     ]
+    }
+   ],
+   "doNow": "Gaan na iemand in jou eie huis voordat Shabbat vanaand begin, en sê dit.",
+   "after": "Hou dan op. Geen “maar” nie, en geen verduideliking nie. Bly jy alleen? Bel die persoon voor sononder.",
+   "closing": "",
+   "actionOfDay": "Gaan na iemand in jou eie huis voordat Shabbat vanaand begin, en sê: “Ek was verkeerd oor … Ek is jammer.” Hou dan op. Geen “maar” nie.",
+   "teaser": "Vir wie hardloop jy nog weg? Dit is vraag 3:",
+   "say": "Ek was verkeerd oor … Ek is jammer."
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "parashah": "Shemot",
+  "year": "5787",
+  "aliyah": 7,
+  "ref": "Shemot 5:1–6:1",
+  "lead": 0,
+  "haftarah": {
+   "ref": "Yeshayahu 27:6–28:13; 29:22–23",
+   "url": "https://www.sefaria.org/Isaiah.27.6-28.13?lang=bi"
+  },
+  "brit": {
+   "en": "Matthew 2:13–23",
+   "af": "Matteus 2:13–23",
+   "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A13-23&version=TLV"
+  },
+  "quiet": true,
+  "en": {
+   "title": "Par’oh Will Not Let You Rest",
+   "blessing": "Shabbat Shalom! May today’s Aliyah free us from every voice that will not let us rest.",
+   "hook": "Moshe obeyed. The same day, Par’oh made the work heavier.",
+   "summary": "Moshe and Aharon tell Par’oh that יהוה says to let His people go and keep a feast to Him, and Par’oh asks who יהוה is that he should listen. He takes away the straw, demands the same number of bricks and calls the people idle. The foremen are beaten, cry out to Par’oh in vain and blame Moshe and Aharon. Moshe returns to יהוה with his question, and Elohim answers that he will now see what He will do to Par’oh.",
+   "waSummary": "Moshe asks Par’oh to let the people go. Par’oh takes away their straw and calls them idle, and Moshe returns to יהוה with his question.",
+   "questions": [
+    {
+     "q": "Whose voice makes you pick up your phone on Shabbat?",
+     "ref": "5:1–5",
+     "now": "It is only one email. They know that you always answer.",
+     "answer": "Par’oh asked who יהוה is that he should listen. Then he complained that Moshe and Aharon were making the people rest from their burdens.",
+     "key": [
+      "Par’oh looked at rest and saw lost production."
+     ]
+    },
+    {
+     "q": "Who taught you to feel guilty when you sit down?",
+     "ref": "5:6–9, 17",
+     "now": "You sit for ten minutes, and you are already making a list in your head.",
+     "answer": "Par’oh took away the straw, kept the number of bricks the same, and called them idle. He wanted them too busy to pay attention to Moshe’s words.",
+     "key": [
+      "A tired man does not ask questions. Par’oh knew that."
+     ]
+    },
+    {
+     "q": "Which rest have you turned down?",
+     "ref": "Yeshayahu 28:12",
+     "now": "You say you are exhausted. You also say you cannot stop now.",
+     "answer": "Yeshayahu says Elohim offered rest for the weary, and they would not listen.",
+     "key": [
+      "In Egypt, Par’oh refused them rest. In Yeshayahu, the people refuse it themselves."
+     ]
+    },
+    {
+     "q": "Where do you go when obedience costs you?",
+     "ref": "5:15–16, 20–23",
+     "now": "You did the right thing and lost the client. You kept Shabbat and lost the shift.",
+     "answer": "The foremen went to Par’oh, and then they blamed Moshe. Moshe went back to יהוה and asked Him why.",
+     "key": [
+      "Moshe did not hide his question. He took it to the One who had sent him."
+     ]
+    },
+    {
+     "q": "What if this is not the end?",
+     "ref": "6:1",
+     "now": "You want to give up, and you want to do it today.",
+     "answer": "Par’oh had just made the work heavier when Elohim told Moshe that now he would see what He would do to Par’oh.",
+     "key": [
+      "Par’oh had spoken. He was not going to have the last word."
+     ]
+    }
+   ],
+   "doNow": "Switch this phone off now. Leave it off until the stars come out.",
+   "after": "Until then, ask nobody in your house to do any work for you. Par’oh would not give them rest. You can.",
+   "closing": "",
+   "actionOfDay": "Switch your phone off now. Leave it off until the stars come out, and ask nobody in your house to do any work for you.",
+   "teaser": "Where do you go when obedience costs you? That is question 4:",
+   "deeper": "In Yeshayahu 27:13 a great shofar sounds, and those driven away to Egypt come to worship יהוה in Yerushalayim. In Matthew 2:15 Yeshua Himself comes out of Egypt, and Matthew links it to Hoshea 11:1, where Elohim calls His son out of Egypt. This week Elohim called Yisra’el His firstborn son while they were still slaves (Shemot 4:22). Egypt does not get to keep what belongs to Elohim."
+  },
+  "af": {
+   "title": "Par’oh Sal Jou Nie Laat Rus Nie",
+   "blessing": "Shabbat Shalom! Mag vandag se Aliyah ons vrymaak van elke stem wat ons nie wil laat rus nie.",
+   "hook": "Moshe was gehoorsaam. Dieselfde dag het Par’oh die werk swaarder gemaak.",
+   "summary": "Moshe en Aharon sê vir Par’oh dat יהוה sê hy moet Sy volk laat gaan om vir Hom fees te vier, en Par’oh vra wie יהוה is dat hy moet luister. Hy neem die strooi weg, eis dieselfde getal stene en noem die volk lui. Die voormanne word geslaan, roep tevergeefs na Par’oh en gee vir Moshe en Aharon die skuld. Moshe gaan terug na יהוה met sy vraag, en Elohim antwoord dat hy nou sal sien wat Hy aan Par’oh gaan doen.",
+   "waSummary": "Moshe vra Par’oh om die volk te laat gaan. Par’oh neem hulle strooi weg en noem hulle lui, en Moshe gaan terug na יהוה met sy vraag.",
+   "questions": [
+    {
+     "q": "Wie se stem laat jou op Shabbat jou foon optel?",
+     "ref": "5:1–5",
+     "now": "Dis net een e-pos. Hulle weet jy antwoord altyd.",
+     "answer": "Par’oh het gevra wie יהוה is dat hy moet luister. Toe kla hy dat Moshe en Aharon die volk van hulle laste laat rus.",
+     "key": [
+      "Par’oh het na rus gekyk en verlore produksie gesien."
+     ]
+    },
+    {
+     "q": "Wie het jou geleer om skuldig te voel as jy gaan sit?",
+     "ref": "5:6–9, 17",
+     "now": "Jy sit tien minute, en jy maak al klaar ’n lys in jou kop.",
+     "answer": "Par’oh het die strooi weggeneem, die getal stene dieselfde gehou en hulle lui genoem. Hy wou hulle te besig hê om op Moshe se woorde ag te slaan.",
+     "key": [
+      "’n Moeë man vra nie vrae nie. Par’oh het dit geweet."
+     ]
+    },
+    {
+     "q": "Watter rus het jy van die hand gewys?",
+     "ref": "Yeshayahu 28:12",
+     "now": "Jy sê jy is uitgeput. Jy sê ook jy kan nie nou ophou nie.",
+     "answer": "Yeshayahu sê Elohim het rus vir die vermoeides aangebied, en hulle wou nie luister nie.",
+     "key": [
+      "In Egipte het Par’oh hulle rus geweier. In Yeshayahu weier die volk dit self."
+     ]
+    },
+    {
+     "q": "Waarheen gaan jy wanneer gehoorsaamheid jou iets kos?",
+     "ref": "5:15–16, 20–23",
+     "now": "Jy het die regte ding gedoen en die kliënt verloor. Jy het Shabbat gehou en die skof verloor.",
+     "answer": "Die voormanne het na Par’oh gegaan, en toe vir Moshe die skuld gegee. Moshe het teruggegaan na יהוה en Hom gevra waarom.",
+     "key": [
+      "Moshe het nie sy vraag weggesteek nie. Hy het dit geneem na die Een wat hom gestuur het."
+     ]
+    },
+    {
+     "q": "Wat as dit nie die einde is nie?",
+     "ref": "6:1",
+     "now": "Jy wil opgee, en jy wil dit vandag doen.",
+     "answer": "Par’oh het pas die werk swaarder gemaak toe Elohim vir Moshe sê dat hy nou sal sien wat Hy aan Par’oh gaan doen.",
+     "key": [
+      "Par’oh het gepraat. Hy sou nie die laaste woord hê nie."
+     ]
+    }
+   ],
+   "doNow": "Sit hierdie foon nou af. Los dit af totdat die sterre uitkom.",
+   "after": "Moet tot dan vir niemand in jou huis vra om vir jou te werk nie. Par’oh wou hulle nie laat rus nie. Jy kan.",
+   "closing": "",
+   "actionOfDay": "Sit jou foon nou af. Los dit af totdat die sterre uitkom, en vra niemand in jou huis om vir jou te werk nie.",
+   "teaser": "Waarheen gaan jy wanneer gehoorsaamheid jou iets kos? Dit is vraag 4:",
+   "deeper": "In Yeshayahu 27:13 word ’n groot shofar geblaas, en dié wat na Egipte verdryf is, kom aanbid יהוה in Yerushalayim. In Matteus 2:15 kom Yeshua self uit Egipte, en Matteus verbind dit met Hoshea 11:1, waar Elohim Sy seun uit Egipte roep. Hierdie week het Elohim Yisra’el Sy eersgebore seun genoem terwyl hulle nog slawe was (Shemot 4:22). Egipte mag nie hou wat aan Elohim behoort nie."
+  }
+ }
+]

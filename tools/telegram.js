@@ -88,14 +88,14 @@ function build(a, lang) {
   // per language: blessing, hook, reference, one-line summary, the 5th question, the Action Step
   // with a "Done" reply, and a teaser that sends readers to the full Aliyah on the website.
   if (c.teaser) {
-    const q = (c.questions || [])[4];
+    const q = (c.questions || [])[a.lead == null ? 4 : a.lead]; // `lead` = the day's main question (from Shemot 5787)
     return [[
       `<b>${esc(c.blessing)}</b>`,
       `<b>${esc(c.hook)}</b>`,
       `Parashat ${esc(a.parashah)} · ${t.ord[a.aliyah - 1]} Aliyah\n${esc(a.ref)}`,
       esc(c.waSummary || c.summary),
       ...(q ? [`<b>${t.q}</b>\n${esc(q.q)} (${esc(q.ref)})`] : []),
-      `<b>${t.aod}</b>\n${esc(c.actionOfDay)}\n<i>${t.done}</i>`,
+      `<b>${t.aod}</b>\n${esc(c.actionOfDay)}${a.quiet ? '' : `\n<i>${t.done}</i>`}`,
       `<b>${esc(c.teaser)}</b>\n${SITE}`,
     ].join('\n\n')];
   }

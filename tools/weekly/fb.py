@@ -19,9 +19,10 @@ def bold(s):
 res = []
 for a in w:
     e, f = a["en"], a["af"]
+    k = a.get('lead', 4)
     cap = "\n\n".join([
         e["hook"], f["hook"],
-        f"Today’s question: {e['questions'][4]['q']}\nVandag se vraag: {f['questions'][4]['q']}\nAnswer in the comments. / Antwoord in die kommentaar.",
+        f"Today’s question: {e['questions'][k]['q']}\nVandag se vraag: {f['questions'][k]['q']}\nAnswer in the comments. / Antwoord in die kommentaar.",
         e["teaser"].rstrip(":") + ".\n" + f["teaser"].rstrip(":") + ".",
         "Today’s Aliyah: link in the first comment.\nVandag se Aliyah: skakel in die eerste kommentaar.",
     ])
