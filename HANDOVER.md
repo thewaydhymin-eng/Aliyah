@@ -89,3 +89,4 @@ If Chris posts something to Telegram by hand, add that date to `telegram/posted.
 - **One action a day** that he can do before closing the page, a different kind each day: `doNow` + `after` (for the person who hesitates), and optionally `message` (WhatsApp button), `say` (words to say aloud) or `timer` (seconds). `actionOfDay` is the full version for Telegram, WhatsApp and Facebook. Chris's test: would I do this myself?
 - `lead` = index of the day's main question (cards, Telegram, WhatsApp, Facebook). `quiet: true` leaves out the "Done" reply and share link (Shabbat). `haftarah` and `brit` hold the reading links.
 - Older weeks still display in the new look without changes.
+- **Copy page every week** (Chris's workflow): `tools/weekly/pages.py WEEK.json wa.json TGDIR OUTDIR fb.json` makes “<Parashah> WhatsApp and Telegram” with WhatsApp, Telegram and Facebook tabs, each text with a Copy button. Publish it as an artifact; he copies from there, not from text files.

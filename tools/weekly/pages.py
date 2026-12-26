@@ -1,10 +1,12 @@
 """Review pages for a new week: the Aliyah preview (all 7 days open) and the WhatsApp + Telegram copy page.
 Usage (from the repo root):
-  python3 tools/weekly/pages.py WEEK.json WA.json TG_DIR OUT_DIR
+  python3 tools/weekly/pages.py WEEK.json WA.json TG_DIR OUT_DIR [FB.json]
+FB.json comes from tools/weekly/fb.py and adds the Facebook tab (post + first comment).
 TG_DIR holds tg-YYYY-MM-DD.txt files from:  ALIYAH_DATE=... node tools/telegram.js preview  (with WEEK.json copied into data/)."""
 import json, sys, html, re, datetime, os
 
 week_f, wa_f, tg_dir, out = sys.argv[1:5]
+fb = json.load(open(sys.argv[5])) if len(sys.argv) > 5 else []
 week = json.load(open(week_f)); wa = json.load(open(wa_f))
 P = week[0]["parashah"]; slug = P.lower()
 R = lambda f: open("src/" + f).read()
@@ -42,10 +44,10 @@ css = ''':root{--bg:#f4efe6;--card:#fff;--ink:#221c17;--muted:#6b625a;--gold:#a6
 button{font:600 14px system-ui,sans-serif;border:0;border-radius:99px;padding:7px 16px;background:#25d366;color:#fff;cursor:pointer}
 pre,.tg{white-space:pre-wrap;word-wrap:break-word;font:15px/1.5 system-ui,sans-serif;margin:0}
 .auto{font-size:13px;color:var(--muted);margin:0 0 8px}[hidden]{display:none}'''
-body = f'''<div class="wrap"><h1>Parashat {html.escape(P)} · WhatsApp and Telegram</h1>
+body = f'''<div class="wrap"><h1>Parashat {html.escape(P)} · WhatsApp, Telegram{" and Facebook" if fb else ""}</h1>
 <p class="lead">WhatsApp: tap Copy and paste into WhatsApp. Telegram posts go out by themselves early each morning once the week is live; copy one here only if you want to post it by hand.</p>
-<div class="tabs"><button type="button" data-tab="wa" aria-pressed="true">WhatsApp</button><button type="button" data-tab="tg" aria-pressed="false">Telegram</button></div>'''
-wa_html, tg_html = "", ""
+<div class="tabs"><button type="button" data-tab="wa" aria-pressed="true">WhatsApp</button><button type="button" data-tab="tg" aria-pressed="false">Telegram</button>{'<button type="button" data-tab="fb" aria-pressed="false">Facebook</button>' if fb else ""}</div>'''
+wa_html, tg_html, fb_html = "", "", ""
 for a in week:
     n = a["aliyah"]; d = datetime.date.fromisoformat(a["date"])
     head = f'<h2>Aliyah {n} · {html.escape(a["en"]["title"])}<span>{days[n-1]} {d.day} {d.strftime("%B")}</span></h2>'
@@ -59,10 +61,15 @@ for a in week:
         i = f"t{n}{k}"; lab = ("English", "Afrikaans")[k] if len(msgs) == 2 else f"Message {k + 1}"
         pair += f'<div class="msg"><div class="top"><b>{lab}</b><small>{chars} characters</small><button type="button" data-c="{i}">Copy</button></div><div class="tg" id="{i}">{text}</div></div>'
     tg_html += f'<section class="day">{head}<p class="auto">Posted automatically with the day’s English and Afrikaans cards.</p><div class="pair">{pair}</div></section>'
-body += f'<div id="wa">{wa_html}</div><div id="tg" hidden>{tg_html}</div></div>'
+    for x in [m for m in fb if m["n"] == n]:
+        pair = ""
+        for i, lab, text in ((f"f{n}p", "1. Post, with the English and Afrikaans cards", x["caption"]), (f"f{n}c", "2. First comment, straight after posting", x["comment"])):
+            pair += f'<div class="msg"><div class="top"><b>{lab}</b><button type="button" data-c="{i}" style="margin-left:auto">Copy</button></div><pre id="{i}">{html.escape(text)}</pre></div>'
+        fb_html += f'<section class="day">{head}<div class="pair">{pair}</div></section>'
+body += f'<div id="wa">{wa_html}</div><div id="tg" hidden>{tg_html}</div>{f"<div id=fb hidden>{fb_html}</div>" if fb else ""}</div>'
 script = '''<script>document.querySelectorAll("[data-c]").forEach(function(b){b.addEventListener("click",function(){var el=document.getElementById(b.dataset.c);function done(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1500)}
 function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");done()}catch(e){}}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(el.textContent).then(done,sel)}else sel()})});
 document.querySelectorAll("[data-tab]").forEach(function(b){b.addEventListener("click",function(){document.querySelectorAll("[data-tab]").forEach(function(x){x.setAttribute("aria-pressed",x===b);document.getElementById(x.dataset.tab).hidden=x!==b})})});</script>'''
-open(f"{out}/{slug}-messages.html", "w").write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{P} WhatsApp and Telegram</title><meta name="claude:search" content="WhatsApp and Telegram texts for one week of daily Aliyah readings, in English and Afrikaans, one section per day. Each message has a Copy button. Two tabs switch between WhatsApp and Telegram. Like a social media posting sheet."><style>{css}</style></head><body>{body}{script}</body></html>')
+open(f"{out}/{slug}-messages.html", "w").write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{P} WhatsApp and Telegram</title><meta name="claude:search" content="WhatsApp, Telegram and Facebook texts for one week of daily Aliyah readings, in English and Afrikaans, one section per day. Each message has a Copy button. Tabs switch between WhatsApp, Telegram and, where included, Facebook. Like a social media posting sheet."><style>{css}</style></head><body>{body}{script}</body></html>')
 print("wrote", f"{out}/{slug}-preview.html", f"{out}/{slug}-messages.html")
