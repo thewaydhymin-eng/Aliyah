@@ -43,7 +43,7 @@ button{font:600 14px system-ui,sans-serif;border:0;border-radius:99px;padding:7p
 pre,.tg{white-space:pre-wrap;word-wrap:break-word;font:15px/1.5 system-ui,sans-serif;margin:0}
 .auto{font-size:13px;color:var(--muted);margin:0 0 8px}[hidden]{display:none}'''
 body = f'''<div class="wrap"><h1>Parashat {html.escape(P)} · WhatsApp and Telegram</h1>
-<p class="lead">Review copy. WhatsApp messages stay under 700 characters: tap Copy and paste into WhatsApp. Telegram posts go out by themselves just after midnight on each day once the week is live; they are shown here so you can check them.</p>
+<p class="lead">WhatsApp: tap Copy and paste into WhatsApp. Telegram posts go out by themselves early each morning once the week is live; copy one here only if you want to post it by hand.</p>
 <div class="tabs"><button type="button" data-tab="wa" aria-pressed="true">WhatsApp</button><button type="button" data-tab="tg" aria-pressed="false">Telegram</button></div>'''
 wa_html, tg_html = "", ""
 for a in week:
@@ -56,12 +56,13 @@ for a in week:
     wa_html += f'<section class="day">{head}<div class="pair">{pair}</div></section>'
     msgs = tg_messages(a["date"]); pair = ""
     for k, (chars, text) in enumerate(msgs):
-        pair += f'<div class="msg"><div class="top"><b>Message {k + 1}</b><small>{chars} characters</small></div><div class="tg">{text}</div></div>'
-    tg_html += f'<section class="day">{head}<p class="auto">Posted automatically at 00:01 with the day’s English and Afrikaans cards.</p><div class="pair">{pair}</div></section>'
+        i = f"t{n}{k}"; lab = ("English", "Afrikaans")[k] if len(msgs) == 2 else f"Message {k + 1}"
+        pair += f'<div class="msg"><div class="top"><b>{lab}</b><small>{chars} characters</small><button type="button" data-c="{i}">Copy</button></div><div class="tg" id="{i}">{text}</div></div>'
+    tg_html += f'<section class="day">{head}<p class="auto">Posted automatically with the day’s English and Afrikaans cards.</p><div class="pair">{pair}</div></section>'
 body += f'<div id="wa">{wa_html}</div><div id="tg" hidden>{tg_html}</div></div>'
 script = '''<script>document.querySelectorAll("[data-c]").forEach(function(b){b.addEventListener("click",function(){var el=document.getElementById(b.dataset.c);function done(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1500)}
 function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");done()}catch(e){}}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(el.textContent).then(done,sel)}else sel()})});
 document.querySelectorAll("[data-tab]").forEach(function(b){b.addEventListener("click",function(){document.querySelectorAll("[data-tab]").forEach(function(x){x.setAttribute("aria-pressed",x===b);document.getElementById(x.dataset.tab).hidden=x!==b})})});</script>'''
-open(f"{out}/{slug}-messages.html", "w").write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{P} WhatsApp and Telegram</title><style>{css}</style></head><body>{body}{script}</body></html>')
+open(f"{out}/{slug}-messages.html", "w").write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{P} WhatsApp and Telegram</title><meta name="claude:search" content="WhatsApp and Telegram texts for one week of daily Aliyah readings, in English and Afrikaans, one section per day. Each message has a Copy button. Two tabs switch between WhatsApp and Telegram. Like a social media posting sheet."><style>{css}</style></head><body>{body}{script}</body></html>')
 print("wrote", f"{out}/{slug}-preview.html", f"{out}/{slug}-messages.html")
