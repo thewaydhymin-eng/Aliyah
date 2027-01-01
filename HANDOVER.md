@@ -90,3 +90,13 @@ If Chris posts something to Telegram by hand, add that date to `telegram/posted.
 - `lead` = index of the day's main question (cards, Telegram, WhatsApp, Facebook). `quiet: true` leaves out the "Done" reply and share link (Shabbat). `haftarah` and `brit` hold the reading links.
 - Older weeks still display in the new look without changes.
 - **Copy page every week** (Chris's workflow): `tools/weekly/pages.py WEEK.json wa.json TGDIR OUTDIR fb.json` makes “<Parashah> WhatsApp and Telegram” with WhatsApp, Telegram and Facebook tabs, each text with a Copy button. Publish it as an artifact; he copies from there, not from text files.
+
+## 8. Added with Va’eira 5787 (January 2027)
+
+- **Chris asked:** every new Parashah is made in the same way as Shemot and Va’eira: review page + copy page first, live only after he says "approved", then 28 cards as separate files.
+- **Photo:** use the 2027 photo (`"photo": "tallit-2027.webp"` on every day; the cards use `assets/photo/tallit-2027-cutout.png`) until he gives another. The cross on the necklace was removed at his request: never use the original.
+- `timerDone` = the words shown when a `timer` ends. Review page: put the photo in as a data URI, because artifacts cannot load it from the site.
+- **Numbering:** Hebrew verse numbers (Sefaria). Brit Chadashah books: Yochanan, Matthew/Matteus, Mark/Markus, Acts/Handelinge.
+- **Actions used so far** (do not repeat soon): Shemot: message a child, pray over a photo, say one true sentence, three minutes of silence, phone with help, apologise at home, phone off. Va’eira: early bedtime alarm, ask the oldest relative, calendar date, ten-minute timer, keep a promise, delete one thing, ask at the table and listen.
+- **Mini-blogs:** 100–120 words per language, English and Afrikaans, easy comment at the end, picture that does not look AI-made. Pictures for Telegraph go in `assets/blog/`.
+- Telegram really posts between about 02:30 and 05:30, not at 00:01, unless cron-job.org is set to 00:01 Africa/Johannesburg.

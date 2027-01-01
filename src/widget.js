@@ -19,8 +19,8 @@
   function fmt(d,L){ var p=d.split("-"), dt=new Date(Date.UTC(+p[0],+p[1]-1,+p[2])); return T[L].wd[dt.getUTCDay()]+" "+(+p[2])+" "+T[L].months[+p[1]-1]+" "+p[0]; }
 
   // Hebrew names for the header; add the coming Parashot here as the year goes on
-  var HEB={"Bereshit": "בְּרֵאשִׁית", "Noach": "נֹחַ", "Lech Lecha": "לֶךְ־לְךָ", "Vayera": "וַיֵּרָא", "Chayey Sarah": "חַיֵּי שָׂרָה", "Chayei Sarah": "חַיֵּי שָׂרָה", "Toldot": "תּוֹלְדֹת", "Vayetze": "וַיֵּצֵא", "Vayishlach": "וַיִּשְׁלַח", "Vayeshev": "וַיֵּשֶׁב", "Miketz": "מִקֵּץ", "Vayigash": "וַיִּגַּשׁ", "Vayechi": "וַיְחִי", "Shemot": "שְׁמוֹת", "Vaera": "וָאֵרָא", "Bo": "בֹּא", "Beshalach": "בְּשַׁלַּח", "Yitro": "יִתְרוֹ", "Mishpatim": "מִשְׁפָּטִים", "Terumah": "תְּרוּמָה", "Tetzaveh": "תְּצַוֶּה", "Ki Tisa": "כִּי תִשָּׂא"};
-  var MEAN={"Vayechi":["And He Lived","En Hy Het Geleef"],"Shemot":["Names","Name"],"Vaera":["And I Appeared","En Ek Het Verskyn"],"Bo":["Come","Kom"],"Beshalach":["When He Let Go","Toe Hy Laat Gaan"]};
+  var HEB={"Bereshit": "בְּרֵאשִׁית", "Noach": "נֹחַ", "Lech Lecha": "לֶךְ־לְךָ", "Vayera": "וַיֵּרָא", "Chayey Sarah": "חַיֵּי שָׂרָה", "Chayei Sarah": "חַיֵּי שָׂרָה", "Toldot": "תּוֹלְדֹת", "Vayetze": "וַיֵּצֵא", "Vayishlach": "וַיִּשְׁלַח", "Vayeshev": "וַיֵּשֶׁב", "Miketz": "מִקֵּץ", "Vayigash": "וַיִּגַּשׁ", "Vayechi": "וַיְחִי", "Shemot": "שְׁמוֹת", "Va’eira": "וָאֵרָא", "Bo": "בֹּא", "Beshalach": "בְּשַׁלַּח", "Yitro": "יִתְרוֹ", "Mishpatim": "מִשְׁפָּטִים", "Terumah": "תְּרוּמָה", "Tetzaveh": "תְּצַוֶּה", "Ki Tisa": "כִּי תִשָּׂא"};
+  var MEAN={"Vayechi":["And He Lived","En Hy Het Geleef"],"Shemot":["Names","Name"],"Va’eira":["And I Appeared","En Ek Het Verskyn"],"Bo":["Come","Kom"],"Beshalach":["When He Let Go","Toe Hy Laat Gaan"]};
   var BOOK={"Bereishit":"Genesis","Bereshit":"Genesis","Shemot":"Exodus","Vayikra":"Leviticus","Bamidbar":"Numbers","Devarim":"Deuteronomy"};
   var tick=0;
   function mm(n){return Math.floor(n/60)+":"+("0"+n%60).slice(-2);}
@@ -33,7 +33,10 @@
     $("tw-aliyah").lang=lang;
     $("tw-en").setAttribute("aria-pressed", lang==="en"); $("tw-af").setAttribute("aria-pressed", lang==="af");
     $("tw-tg").textContent = L.tg; $("tw-wa").textContent = L.wa;
-    if(!$("tw-photo").src) $("tw-photo").src=(BASE||"")+"/assets/photo/tallit-web.webp";
+    // each week may name its own header photo (`photo` in the week data)
+    var ph=(BASE||"")+"/assets/photo/"+((current&&current.photo)||"tallit-web.webp"), im=$("tw-photo");
+    if(im.getAttribute("src")!==ph) im.src=ph;
+    im.className="tw-photo"+(current&&current.photo?" wide":"");
     var wk = $("tw-week"); wk.innerHTML="";
     for(var i=1;i<=7;i++){
       var hit = current && live.filter(function(a){return a.parashah===current.parashah && a.aliyah===i;})[0];
@@ -79,7 +82,7 @@
       var btn=this,end=Date.now()+c.timer*1000; btn.disabled=true; btn.textContent=mm(c.timer);
       try{ var x=new (window.AudioContext||window.webkitAudioContext)(),t=x.currentTime+c.timer,o=x.createOscillator(),g=x.createGain();
         o.frequency.value=440; g.gain.value=0; g.gain.setValueAtTime(.3,t); g.gain.linearRampToValueAtTime(0,t+3); o.connect(g); g.connect(x.destination); o.start(); o.stop(t+3); }catch(e){}
-      tick=setInterval(function(){ var r=Math.max(0,Math.ceil((end-Date.now())/1000)); btn.textContent=r?mm(r):L.done; if(!r) clearInterval(tick); },250);
+      tick=setInterval(function(){ var r=Math.max(0,Math.ceil((end-Date.now())/1000)); btn.textContent=r?mm(r):(c.timerDone||L.done); if(!r) clearInterval(tick); },250);
     };
   }
   function setLang(l){ lang=l; try{ localStorage.setItem("tw-lang", l); }catch(e){} render(); }

@@ -20,6 +20,9 @@ POP_B, POP_M = G + "Poppins-Bold.ttf", G + "Poppins-Medium.ttf"
 LORA, LORA_I = G + "Lora-Variable.ttf", G + "Lora-Italic-Variable.ttf"
 OUT, REPO, WEEK, TXT = sys.argv[1:5]
 PHOTO = Image.open(REPO + "/assets/photo/tallit-cutout.png").convert("RGBA")
+# the week data may name its own photo (`photo`: "x.webp" on the site, "x-cutout.png" here)
+_wp = json.load(open(sys.argv[3]))[0].get("photo")
+if _wp: PHOTO = Image.open(REPO + "/assets/photo/" + _wp.replace(".webp", "-cutout.png")).convert("RGBA")
 LOGO = Image.open(REPO + "/assets/logo.png").convert("RGBA")
 CH1 = os.environ.get("CHANUKAH_DAY1")
 RC = set(filter(None, os.environ.get("ROSH_CHODESH", "").split(",")))
@@ -131,7 +134,7 @@ def style1(a, L, t, P):
     fb, lb, sb = fit(t["big"].upper(), ANTON, 920, 470, 190, minsize=90)
     y = top
     for ln in lb: d.text((76, y), ln, font=fb, fill="white"); y += int(sb * 1.06)
-    y += 10
+    y += 34
     fs, ls, ss = fit(t["small"].upper(), ANTON, 920, 860 - y, 100, minsize=56)
     for ln in ls: d.text((76, y), ln, font=fs, fill=acc); y += int(ss * 1.08)
     photo(im, 470, x_right=W + 20)
@@ -163,10 +166,11 @@ def style2(a, L, t, P):
         hw = f.getlength(ln)
         d.rectangle((x0 - 12, y + int(s * .14), x0 + hw + 18, y + lh + 6), fill=hi)
         d.text((x0, y), ln, font=f, fill="white"); y += lh
-    photo(im, 530, x_left=-40, shadow=False)
+    wide = PHOTO.width > PHOTO.height  # landscape photo: smaller, so the text on the right stays clear
+    photo(im, 460 if wide else 530, x_left=-40, shadow=False)
     d = ImageDraw.Draw(im); rx = W - 80
     sf = F(POP_B, 30)
-    side = t["side"].upper(); lines = wrap(side, sf, 470)
+    side = t["side"].upper(); lines = wrap(side, sf, 360 if wide else 470)
     sy = 1000 - (len(lines) - 1) * 40
     for ln in lines: tracked(d, (rx, sy), ln, sf, INK, 2, "r"); sy += 40
     tracked(d, (rx, sy + 6), t["sref"], F(LORA_I, 34, "Italic"), (95, 90, 88), 0, "r")
@@ -217,7 +221,7 @@ for a in week:
     n = a["aliyah"]; P = PAL[n]
     for L in ("en", "af"):
         t = txt[str(n)][L]; suf = "-af" if L == "af" else ""
-        base = f"{OUT}/{a['parashah'].lower()}-aliyah-{n}"
+        base = f"{OUT}/{a['parashah'].lower().replace('’','')}-aliyah-{n}"
         style1(a, L, t, P).convert("RGB").save(f"{base}-bold{suf}.jpg", quality=92)
         style2(a, L, t, P).convert("RGB").save(f"{base}-question{suf}.jpg", quality=92)
         night = chanukah_night(a)

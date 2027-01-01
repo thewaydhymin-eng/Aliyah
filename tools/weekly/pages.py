@@ -8,7 +8,8 @@ import json, sys, html, re, datetime, os
 week_f, wa_f, tg_dir, out = sys.argv[1:5]
 fb = json.load(open(sys.argv[5])) if len(sys.argv) > 5 else []
 week = json.load(open(week_f)); wa = json.load(open(wa_f))
-P = week[0]["parashah"]; slug = P.lower()
+import re as _re
+P = week[0]["parashah"]; slug = _re.sub(r"[^a-z0-9]+", "-", P.lower()).strip("-")
 R = lambda f: open("src/" + f).read()
 
 # ── 1. Aliyah preview: the live widget with every day open ──
